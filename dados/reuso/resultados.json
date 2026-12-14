@@ -1,0 +1,128 @@
+{
+  "schema": "pulso-holdout-policy-v1",
+  "node_version": "v22.14.0",
+  "plan_sha256": "99864f89a2c04716a66f2e8f0dfbe9fadf549124e73e3aa392005b192bc742ea",
+  "gml_sha256": {
+    "scripts/scr_runtime_helpers/scr_runtime_helpers.gml": "714c08e0e5eaf9ea5835431dede6f49c1d691e351b5ef7988ad2828b8e12d853",
+    "scripts/scr_calibration_runtime/scr_calibration_runtime.gml": "2455c2de954dc34ca19156eebec13578dbb3d7241c1b65b9c8409733943c7aae",
+    "scripts/scr_judgement_runtime/scr_judgement_runtime.gml": "1773a1f5ba63e0717a65b64869f29b28ca40a587660d129fb1d4a0916ac4690e",
+    "objects/obj_gameplay_manager/Create_0.gml": "fa916a814c2d7e76a8a7adb6b7c3415de486d1f4b5138dd3b73fedb368fd125e"
+  },
+  "selected_gml_sha256": "f56429c0914433a90d20a413017834ae04dc3e53b4bdff9dc214a0e68c856e5b",
+  "executable_sha256": "226b267a86e2e95144959f51123e3e0f35f4be8a2e162d813b37acc6aa9d9d68",
+  "checks": 6,
+  "selection": "current normal-play holdout functions in Node with engine array primitives adapted",
+  "raw_rows": 7000,
+  "raw_rows_sha256": "d1a46b4778eaef149b47922df3d03cd2057defefbe09b2b78f258e110558f266",
+  "cases": [
+    {
+      "case_id": "stable",
+      "holdout_bias_ms": 140,
+      "followup_bias_ms": 140,
+      "passed": 1000,
+      "refused": 0,
+      "better": 0,
+      "tied": 1000,
+      "worse": 0,
+      "primary_reasons": {
+        "ok": 1000
+      },
+      "followup_absolute_error_gate_ms": 0,
+      "followup_absolute_error_always_use_ms": 0
+    },
+    {
+      "case_id": "reversal_persists",
+      "holdout_bias_ms": 0,
+      "followup_bias_ms": 0,
+      "passed": 0,
+      "refused": 1000,
+      "better": 1000,
+      "tied": 0,
+      "worse": 0,
+      "primary_reasons": {
+        "mediana_residual_acima_do_limite": 1000
+      },
+      "followup_absolute_error_gate_ms": 0,
+      "followup_absolute_error_always_use_ms": 140
+    },
+    {
+      "case_id": "reversal_temporary",
+      "holdout_bias_ms": 0,
+      "followup_bias_ms": 140,
+      "passed": 0,
+      "refused": 1000,
+      "better": 0,
+      "tied": 0,
+      "worse": 1000,
+      "primary_reasons": {
+        "mediana_residual_acima_do_limite": 1000
+      },
+      "followup_absolute_error_gate_ms": 140,
+      "followup_absolute_error_always_use_ms": 0
+    },
+    {
+      "case_id": "reversal_after_gate",
+      "holdout_bias_ms": 140,
+      "followup_bias_ms": 0,
+      "passed": 1000,
+      "refused": 0,
+      "better": 0,
+      "tied": 1000,
+      "worse": 0,
+      "primary_reasons": {
+        "ok": 1000
+      },
+      "followup_absolute_error_gate_ms": 140,
+      "followup_absolute_error_always_use_ms": 140
+    },
+    {
+      "case_id": "boundary_below",
+      "holdout_bias_ms": 118,
+      "followup_bias_ms": 118,
+      "passed": 869,
+      "refused": 131,
+      "better": 0,
+      "tied": 869,
+      "worse": 131,
+      "primary_reasons": {
+        "ok": 869,
+        "mediana_residual_acima_do_limite": 131
+      },
+      "followup_absolute_error_gate_ms": 34.576,
+      "followup_absolute_error_always_use_ms": 22
+    },
+    {
+      "case_id": "boundary_above",
+      "holdout_bias_ms": 112,
+      "followup_bias_ms": 112,
+      "passed": 128,
+      "refused": 872,
+      "better": 0,
+      "tied": 128,
+      "worse": 872,
+      "primary_reasons": {
+        "mediana_residual_acima_do_limite": 860,
+        "ok": 128,
+        "mediana_residual_por_bloco_acima_do_limite": 7,
+        "mediana_residual_por_lane_acima_do_limite": 5
+      },
+      "followup_absolute_error_gate_ms": 101.248,
+      "followup_absolute_error_always_use_ms": 28
+    },
+    {
+      "case_id": "stable_five_misses",
+      "holdout_bias_ms": 140,
+      "followup_bias_ms": 140,
+      "passed": 0,
+      "refused": 1000,
+      "better": 0,
+      "tied": 0,
+      "worse": 1000,
+      "primary_reasons": {
+        "taxa_de_miss_acima_do_limite": 1000
+      },
+      "followup_absolute_error_gate_ms": 140,
+      "followup_absolute_error_always_use_ms": 0
+    }
+  ]
+}

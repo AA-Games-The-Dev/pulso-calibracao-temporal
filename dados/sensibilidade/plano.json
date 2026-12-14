@@ -1,0 +1,15 @@
+{
+  "schema": "pulso-estimator-sensitivity-v1",
+  "seed": 180026,
+  "replicates_per_scenario": 1000,
+  "acquisition_inputs": 32,
+  "holdout_inputs": 16,
+  "base_bias_ms": 140,
+  "additional_clean_biases_ms": [-280, 0, 280],
+  "uniform_jitter_half_width_ms": 12,
+  "contamination_magnitude_ms": 100,
+  "one_sided_contaminated_counts": [0, 4, 8, 12, 16],
+  "balanced_contaminated_count": 8,
+  "future_shift_ms": 80,
+  "diagnostic_tolerance_ms": 15
+}

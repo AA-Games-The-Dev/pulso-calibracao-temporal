@@ -1,0 +1,8 @@
+/saida*/
+__pycache__/
+*.pyc
+/gamemaker/sounds/*/*.wav
+/gamemaker/output/
+/gamemaker/*.resource_order
+/bin/
+/partida-local/

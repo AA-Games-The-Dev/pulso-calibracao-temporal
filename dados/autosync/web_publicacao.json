@@ -1,0 +1,82 @@
+{
+  "build": "rhythm-pilot-e21d8392d344032a3301-schedule1",
+  "assets": {
+    "index.html": {
+      "v12": "886277fd88bfd783c9b308ee54f131b17800908006124b5b95f53d2d39f2a0e9",
+      "v13": "3c31b3ef0b7c0c5498b5d3d4b2eb79ca6b3ea8dcc720f4c515cdd6330a438c9c",
+      "hosted": "586294f24385cb7300ecac9598de124b4090be59eb8331129b0545a8ce50ac78",
+      "matched_hosted": false,
+      "verified_difference": "Cloudflare challenge script immediately before </body>"
+    },
+    "research-build.json": {
+      "v12": "65ce75ce75c15ca7866d9eb264ed30dad69dfa13c07304aea84d8c7cb0dc3abb",
+      "v13": "d1b8f466b4002c5d235148f8eb597771195f5bb118e58bf31e024338d7316ff7",
+      "hosted": "d1b8f466b4002c5d235148f8eb597771195f5bb118e58bf31e024338d7316ff7",
+      "matched_hosted": true
+    },
+    "pilot-package.json": {
+      "v12": "edcff10f6a1c533e0f1f53ee85128d2ac3b24cbdc57ce53db9d59cb680eb4461",
+      "v13": "8c18e4245539dd27caa443e78cda88dcf3a451b1ff618e785d28e13f7a2db312",
+      "hosted": "8c18e4245539dd27caa443e78cda88dcf3a451b1ff618e785d28e13f7a2db312",
+      "matched_hosted": true
+    },
+    "music-library-assets.json": {
+      "v12": "a7f82d4212394e11a756e9d81c2013d591cdad145c41f5bdf4affb3b5dba2e7c",
+      "v13": "a7f82d4212394e11a756e9d81c2013d591cdad145c41f5bdf4affb3b5dba2e7c",
+      "hosted": "a7f82d4212394e11a756e9d81c2013d591cdad145c41f5bdf4affb3b5dba2e7c",
+      "matched_hosted": true
+    },
+    "html5game/TCC auto calibration.js": {
+      "v12": "26c834e5aedfb2c28a8445dedf3d9ee938a5a10c651fa4c9ee5740f575673164",
+      "v13": "58c75a8904d6cdf390e2bd6538fb369db14c15d522967454ce7a1781f7069a4e",
+      "hosted": "58c75a8904d6cdf390e2bd6538fb369db14c15d522967454ce7a1781f7069a4e",
+      "matched_hosted": true
+    },
+    "html5game/tph_rr_research_web.js": {
+      "v12": "a5b256423e3cf37ed0152cb17e9e1bd0ab11b4fee301366946f11749d05e1f33",
+      "v13": "7cbbdd0a7bbfe1c1406bb19e70a1355f8e55253c222365950527812aa5256b7f",
+      "hosted": "7cbbdd0a7bbfe1c1406bb19e70a1355f8e55253c222365950527812aa5256b7f",
+      "matched_hosted": true
+    },
+    "html5game/charts/library/swing-wave-easy.json": {
+      "v12": "0a1befcaf7d54bbd63acc5de15caccb64e530116581bfbc60b8642a7b367ef86",
+      "v13": "0a1befcaf7d54bbd63acc5de15caccb64e530116581bfbc60b8642a7b367ef86",
+      "hosted": "0a1befcaf7d54bbd63acc5de15caccb64e530116581bfbc60b8642a7b367ef86",
+      "matched_hosted": true
+    },
+    "html5game/charts/pilot_musical_chart_v1.json": {
+      "v12": "7a3c81d17079857015998d40300043ce0b9aa90385b4dd7cdc00cefc20b39f83",
+      "v13": "7a3c81d17079857015998d40300043ce0b9aa90385b4dd7cdc00cefc20b39f83",
+      "hosted": "7a3c81d17079857015998d40300043ce0b9aa90385b4dd7cdc00cefc20b39f83",
+      "matched_hosted": true
+    },
+    "html5game/snd_library_swing_wave.mp3": {
+      "v12": "37019d57ebab3735b16e11f97d47cf49ddd22fac3365edeaf3944339fc46e24e",
+      "v13": "37019d57ebab3735b16e11f97d47cf49ddd22fac3365edeaf3944339fc46e24e",
+      "hosted": "37019d57ebab3735b16e11f97d47cf49ddd22fac3365edeaf3944339fc46e24e",
+      "matched_hosted": true
+    },
+    "html5game/snd_library_swing_wave.ogg": {
+      "v12": "853b6bb64c602f3c2cebd9c55019ac19a473e9c490580a9dfa7d3343672119c7",
+      "v13": "853b6bb64c602f3c2cebd9c55019ac19a473e9c490580a9dfa7d3343672119c7",
+      "hosted": "853b6bb64c602f3c2cebd9c55019ac19a473e9c490580a9dfa7d3343672119c7",
+      "matched_hosted": true
+    },
+    "html5game/save/experiment_log.jsonl": {
+      "v12": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "v13": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hosted": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matched_hosted": true
+    },
+    "instrucoes.pdf": {
+      "v12": "0d7158a34d7d3f2df77ccab2f4d69728e3e0e19ed9ed7b799f554f21a07a563e",
+      "v13": "0d7158a34d7d3f2df77ccab2f4d69728e3e0e19ed9ed7b799f554f21a07a563e",
+      "hosted": "0d7158a34d7d3f2df77ccab2f4d69728e3e0e19ed9ed7b799f554f21a07a563e",
+      "matched_hosted": true
+    }
+  },
+  "snapshot": {
+    "sha256": "eb948f71318f63ce0895797baeafc17acbc8a5fec5a3af8b5d4266ee972a1028",
+    "content": "window.pulsoChartSnapshot = {\"schema_version\":1,\"library\":{},\"study\":null};\n"
+  }
+}

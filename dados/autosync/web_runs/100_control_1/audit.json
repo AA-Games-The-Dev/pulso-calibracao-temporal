@@ -1,0 +1,45 @@
+{
+  "path": "100_control_1",
+  "attempt": "rr_4005581727000_1506306726_attempt_1",
+  "session": "rr_4005581727000_1506306726",
+  "valid": true,
+  "method": "control",
+  "requested_ms": 100,
+  "offset": 0,
+  "session_result_applied": false,
+  "persistence": "session_only_memory",
+  "internal_B": 115.66666666666424,
+  "decision_stage": 0,
+  "holdout_validation": {
+    "evaluated": false,
+    "passed": false,
+    "reason": "not_evaluated"
+  },
+  "dispatch_ms": {
+    "n": 99,
+    "min": 0,
+    "median": 6.333333333343035,
+    "max": 10.666666666656965
+  },
+  "gml_minus_dom_ms": {
+    "n": 99,
+    "min": 0.0,
+    "median": 8.0,
+    "max": 21.33333333333212
+  },
+  "gml_minus_chart_ms": {
+    "n": 99,
+    "min": 100,
+    "median": 111.66666666666788,
+    "max": 130.33333333332848
+  },
+  "observed_steps_ms": {
+    "n": 4002,
+    "min": 16,
+    "median": 17.0,
+    "max": 18
+  },
+  "nkeys": 99,
+  "export_sha256": "420937f15052bdd8f895bfd2714fd75d95804af0535d067a7b785fe5aa1192e8",
+  "chrome": "158.0.8127.107"
+}

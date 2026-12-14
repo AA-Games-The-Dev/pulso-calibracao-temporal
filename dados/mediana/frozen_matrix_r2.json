@@ -1,0 +1,36 @@
+{
+  "audits_failed": [],
+  "cases": [
+    "baseline-zero",
+    "variant-zero",
+    "variant-positive140",
+    "variant-negative140",
+    "variant-positive280",
+    "variant-negative280",
+    "variant-jitter",
+    "variant-last-acq-miss",
+    "variant-incomplete",
+    "variant-drift80",
+    "variant-hitch240",
+    "variant-verify-failure"
+  ],
+  "tag": "frozen-r2",
+  "schema": "transition-frozen-matrix/1",
+  "started_utc": "2026-11-17T04:48:21.1219441Z",
+  "completed_utc": "2026-11-17T05:03:17.7791847Z",
+  "completed_cases": [
+    "baseline-zero",
+    "variant-zero",
+    "variant-positive140",
+    "variant-negative140",
+    "variant-positive280",
+    "variant-negative280",
+    "variant-jitter",
+    "variant-last-acq-miss",
+    "variant-incomplete",
+    "variant-drift80",
+    "variant-hitch240",
+    "variant-verify-failure"
+  ],
+  "status": "passed"
+}

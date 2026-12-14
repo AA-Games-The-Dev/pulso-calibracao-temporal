@@ -1,0 +1,792 @@
+{
+  "schema": "transition-matrix-final-audit/1",
+  "cases": [
+    {
+      "case_id": "baseline-zero-frozen-r2",
+      "passed": true,
+      "errors": [],
+      "accepted_estimation_samples": 0,
+      "persisted": false,
+      "applied_offset_ms": 0.0,
+      "min_holdout_lead_ms": 890.0390930175781,
+      "max_unforced_step_ms": 52.231,
+      "max_lateness_ms": 19.94000244140625,
+      "full_source_snapshots_present": true,
+      "expected_outcome": "reject_preflight",
+      "final_music_offset_ms": 0.0,
+      "holdout_reason": "fronteira_holdout_invalida",
+      "acquisition_closed_runtime_ms": 56666.98455810547,
+      "frozen_song_ms": 55767.02880859375
+    },
+    {
+      "case_id": "variant-zero-frozen-r2",
+      "passed": true,
+      "errors": [],
+      "accepted_estimation_samples": 38,
+      "persisted": true,
+      "applied_offset_ms": -0.0,
+      "min_holdout_lead_ms": 890.0390930175781,
+      "max_unforced_step_ms": 28.809,
+      "max_lateness_ms": 19.94000244140625,
+      "full_source_snapshots_present": true,
+      "expected_outcome": "persist",
+      "final_music_offset_ms": -0.0,
+      "holdout_reason": "ok",
+      "acquisition_closed_runtime_ms": 54767.07458496094,
+      "frozen_song_ms": 55767.02880859375
+    },
+    {
+      "case_id": "variant-positive140-frozen-r2",
+      "passed": true,
+      "errors": [],
+      "accepted_estimation_samples": 50,
+      "persisted": true,
+      "applied_offset_ms": 140.0,
+      "min_holdout_lead_ms": 890.1988525390625,
+      "max_unforced_step_ms": 33.452,
+      "max_lateness_ms": 19.91436767578125,
+      "full_source_snapshots_present": true,
+      "expected_outcome": "persist",
+      "final_music_offset_ms": 140.0,
+      "holdout_reason": "ok",
+      "acquisition_closed_runtime_ms": 54897.07565307617,
+      "frozen_song_ms": 55897.00698852539
+    },
+    {
+      "case_id": "variant-negative140-frozen-r2",
+      "passed": true,
+      "errors": [],
+      "accepted_estimation_samples": 50,
+      "persisted": true,
+      "applied_offset_ms": -140.0,
+      "min_holdout_lead_ms": 890.1747436523438,
+      "max_unforced_step_ms": 81.022,
+      "max_lateness_ms": 19.91558837890625,
+      "full_source_snapshots_present": true,
+      "expected_outcome": "persist",
+      "final_music_offset_ms": -140.0,
+      "holdout_reason": "ok",
+      "acquisition_closed_runtime_ms": 54617.07305908203,
+      "frozen_song_ms": 55617.03109741211
+    },
+    {
+      "case_id": "variant-positive280-frozen-r2",
+      "passed": true,
+      "errors": [],
+      "accepted_estimation_samples": 50,
+      "persisted": true,
+      "applied_offset_ms": 280.0,
+      "min_holdout_lead_ms": 890.0381774902344,
+      "max_unforced_step_ms": 31.884,
+      "max_lateness_ms": 19.894683837890625,
+      "full_source_snapshots_present": true,
+      "expected_outcome": "persist",
+      "final_music_offset_ms": 280.0,
+      "holdout_reason": "ok",
+      "acquisition_closed_runtime_ms": 55037.07504272461,
+      "frozen_song_ms": 56037.00637817383
+    },
+    {
+      "case_id": "variant-negative280-frozen-r2",
+      "passed": true,
+      "errors": [],
+      "accepted_estimation_samples": 50,
+      "persisted": true,
+      "applied_offset_ms": -280.0,
+      "min_holdout_lead_ms": 890.0149841308594,
+      "max_unforced_step_ms": 26.466,
+      "max_lateness_ms": 19.960296630859375,
+      "full_source_snapshots_present": true,
+      "expected_outcome": "persist",
+      "final_music_offset_ms": -280.0,
+      "holdout_reason": "ok",
+      "acquisition_closed_runtime_ms": 54487.098693847656,
+      "frozen_song_ms": 55487.030029296875
+    },
+    {
+      "case_id": "variant-jitter-frozen-r2",
+      "passed": true,
+      "errors": [],
+      "accepted_estimation_samples": 50,
+      "persisted": true,
+      "applied_offset_ms": 140.0,
+      "min_holdout_lead_ms": 890.0146789550781,
+      "max_unforced_step_ms": 30.674,
+      "max_lateness_ms": 19.140106201171875,
+      "full_source_snapshots_present": true,
+      "expected_outcome": "persist",
+      "final_music_offset_ms": 140.0,
+      "holdout_reason": "ok",
+      "acquisition_closed_runtime_ms": 54897.07565307617,
+      "frozen_song_ms": 55897.00698852539
+    },
+    {
+      "case_id": "variant-last-acq-miss-frozen-r2",
+      "passed": true,
+      "errors": [],
+      "accepted_estimation_samples": 38,
+      "persisted": true,
+      "applied_offset_ms": -0.0,
+      "min_holdout_lead_ms": 890.0140686035156,
+      "max_unforced_step_ms": 33.173,
+      "max_lateness_ms": 19.91497802734375,
+      "full_source_snapshots_present": true,
+      "expected_outcome": "persist",
+      "final_music_offset_ms": -0.0,
+      "holdout_reason": "ok",
+      "acquisition_closed_runtime_ms": 55107.051849365234,
+      "frozen_song_ms": 55757.03048706055
+    },
+    {
+      "case_id": "variant-incomplete-frozen-r2",
+      "passed": true,
+      "errors": [],
+      "accepted_estimation_samples": 0,
+      "persisted": false,
+      "applied_offset_ms": 0.0,
+      "min_holdout_lead_ms": 893.4463500976562,
+      "max_unforced_step_ms": 31.861,
+      "max_lateness_ms": 19.94000244140625,
+      "full_source_snapshots_present": true,
+      "expected_outcome": "reject_holdout",
+      "final_music_offset_ms": 0.0,
+      "holdout_reason": "candidato_fino_incompleto",
+      "acquisition_closed_runtime_ms": 55107.051849365234,
+      "frozen_song_ms": 55757.03048706055
+    },
+    {
+      "case_id": "variant-drift80-frozen-r2",
+      "passed": true,
+      "errors": [],
+      "accepted_estimation_samples": 38,
+      "persisted": false,
+      "applied_offset_ms": -0.0,
+      "min_holdout_lead_ms": 890.0390930175781,
+      "max_unforced_step_ms": 28.352,
+      "max_lateness_ms": 19.938018798828125,
+      "full_source_snapshots_present": true,
+      "expected_outcome": "reject_holdout",
+      "final_music_offset_ms": 0.0,
+      "holdout_reason": "mediana_residual_acima_do_limite",
+      "acquisition_closed_runtime_ms": 54767.07458496094,
+      "frozen_song_ms": 55767.02880859375
+    },
+    {
+      "case_id": "variant-hitch240-frozen-r2",
+      "passed": true,
+      "errors": [],
+      "accepted_estimation_samples": 38,
+      "persisted": false,
+      "applied_offset_ms": -0.0,
+      "min_holdout_lead_ms": 890.0390930175781,
+      "max_unforced_step_ms": 29.403,
+      "max_lateness_ms": 19.7310791015625,
+      "full_source_snapshots_present": true,
+      "expected_outcome": "reject_holdout",
+      "final_music_offset_ms": 0.0,
+      "holdout_reason": "step_individual_acima_da_janela_de_julgamento",
+      "acquisition_closed_runtime_ms": 54757.076263427734,
+      "frozen_song_ms": 55757.03048706055
+    },
+    {
+      "case_id": "variant-verify-failure-frozen-r2",
+      "passed": true,
+      "errors": [],
+      "accepted_estimation_samples": 50,
+      "persisted": false,
+      "applied_offset_ms": 140.0,
+      "min_holdout_lead_ms": 890.0397033691406,
+      "max_unforced_step_ms": 31.548,
+      "max_lateness_ms": 19.798599243164062,
+      "full_source_snapshots_present": true,
+      "expected_outcome": "reject_persistence",
+      "final_music_offset_ms": 0.0,
+      "holdout_reason": "ok",
+      "acquisition_closed_runtime_ms": 54907.073974609375,
+      "frozen_song_ms": 55907.005310058594
+    }
+  ],
+  "passed": true,
+  "source_fingerprints": [
+    "198cccfa2353fc01642733f2f88477968fc26cc41b4d634ce37a8ad10229d1a2"
+  ],
+  "one_toolchain_across_cases": true,
+  "matrix_sha256": "57941b89feecd0997805c10bb7e6fbd8d988f79ac53a83f8aa936d560d912ab9",
+  "artifacts": [
+    {
+      "path": "baseline-zero-frozen-r2/request.json",
+      "bytes": 550,
+      "sha256": "db98e78bfa1cfa444b90a63f50c8a44816e3587b6a524dea4ac76cb558bca6ec"
+    },
+    {
+      "path": "baseline-zero-frozen-r2/transition_probe_result.json",
+      "bytes": 209178,
+      "sha256": "19574e526401b90c3228b3b44f22b12a67313ca4de8618893f7f958ba02d5552"
+    },
+    {
+      "path": "baseline-zero-frozen-r2/transition_probe_preflight.json",
+      "bytes": 5339,
+      "sha256": "77d123de90e1627cb3d3fa6667cc42a7228895f65e79c4435a7b09949554dfe6"
+    },
+    {
+      "path": "baseline-zero-frozen-r2/experiment_log.jsonl",
+      "bytes": 327261,
+      "sha256": "b61fa5b6d9339d041be8a3c5e947e12c15085f8291149a0c1008149892313320"
+    },
+    {
+      "path": "baseline-zero-frozen-r2/settings.ini",
+      "bytes": 1194,
+      "sha256": "382a475fe454db3726c39137915f6363bb36958d08344b45cdd7b4d8b1440e17"
+    },
+    {
+      "path": "baseline-zero-frozen-r2/sources-before.json",
+      "bytes": 57874,
+      "sha256": "8d05b77e8f24ec27bc642938b6f1f38c3f2026c62fb18a1dc2bd7e1b0e3e8a36"
+    },
+    {
+      "path": "baseline-zero-frozen-r2/sources-after.json",
+      "bytes": 76572,
+      "sha256": "64bb01a5e1d6eb7f437c57fb81ae58c89c421704bc54319f93c6e93f43c93a2f"
+    },
+    {
+      "path": "baseline-zero-frozen-r2/audit.json",
+      "bytes": 334,
+      "sha256": "3f6714e6ad389f4800330e00104630faef63e37852a1ca866d52488ed2c2471f"
+    },
+    {
+      "path": "baseline-zero-frozen-r2/verification.json",
+      "bytes": 2442,
+      "sha256": "a505cdf089211c91c62989c9bfb888142751751f64d8fb0e4253048664c4ddb4"
+    },
+    {
+      "path": "variant-zero-frozen-r2/request.json",
+      "bytes": 442,
+      "sha256": "6dca0317af065b9be919813ff2f293e73d852685d0c76741d77807c2c4f4a514"
+    },
+    {
+      "path": "variant-zero-frozen-r2/transition_probe_result.json",
+      "bytes": 209052,
+      "sha256": "86647bf1fe5f87c3292af2d6923168aa1a61d66b7c7f50197bbe06b5ed86930a"
+    },
+    {
+      "path": "variant-zero-frozen-r2/transition_probe_preflight.json",
+      "bytes": 5192,
+      "sha256": "90325be703799b1a889a89b71f5c6f826b5b7cdcb64eaf28037654302999e75e"
+    },
+    {
+      "path": "variant-zero-frozen-r2/experiment_log.jsonl",
+      "bytes": 424213,
+      "sha256": "aada3434385dfc33705619317e74afbf4a3b946847e2e3a742018951d73670ff"
+    },
+    {
+      "path": "variant-zero-frozen-r2/settings.ini",
+      "bytes": 1390,
+      "sha256": "fdf571754037093759a8f1dedc6b558619aaa5dc9d2ea2573c3fdf6a2877473d"
+    },
+    {
+      "path": "variant-zero-frozen-r2/sources-before.json",
+      "bytes": 57874,
+      "sha256": "931ce5a44c4dec4e6600b17324408ebaffb6b64cb6c5533fd10c117b84603968"
+    },
+    {
+      "path": "variant-zero-frozen-r2/sources-after.json",
+      "bytes": 76572,
+      "sha256": "f19eecf92d0cdb1169857c25f100917783761c0703453d50215aa7836cc385c3"
+    },
+    {
+      "path": "variant-zero-frozen-r2/audit.json",
+      "bytes": 334,
+      "sha256": "5cb467d51770559994b9d0643673f73e1d64ba37146eba4888305bbb610f8bd2"
+    },
+    {
+      "path": "variant-zero-frozen-r2/verification.json",
+      "bytes": 2441,
+      "sha256": "df211c60bab8b543fb1455558b5548cc9b88ec88145a9e9ab1631b243129eda7"
+    },
+    {
+      "path": "variant-positive140-frozen-r2/request.json",
+      "bytes": 460,
+      "sha256": "633b1e5c5e5041eff67b70488995a9e99927826c435fdbe0b81b712f14f0046d"
+    },
+    {
+      "path": "variant-positive140-frozen-r2/transition_probe_result.json",
+      "bytes": 210198,
+      "sha256": "cd08f41d85392994f21daa51fb707593caba8dae80f583cd54c249bc42c17827"
+    },
+    {
+      "path": "variant-positive140-frozen-r2/transition_probe_preflight.json",
+      "bytes": 5192,
+      "sha256": "90325be703799b1a889a89b71f5c6f826b5b7cdcb64eaf28037654302999e75e"
+    },
+    {
+      "path": "variant-positive140-frozen-r2/experiment_log.jsonl",
+      "bytes": 467601,
+      "sha256": "75a9616d6fecbf06fd67f2a25000b8f34c96387ced430391960e35d1878b9cf4"
+    },
+    {
+      "path": "variant-positive140-frozen-r2/settings.ini",
+      "bytes": 1394,
+      "sha256": "2b5c96ca9373809fe5e55aa538ab700c08df37e9a062c0f0d426501e063250f7"
+    },
+    {
+      "path": "variant-positive140-frozen-r2/sources-before.json",
+      "bytes": 57874,
+      "sha256": "c159feb20c11fbebf7eb3936c5f845c4b01ff129192079712b68093f96abebcf"
+    },
+    {
+      "path": "variant-positive140-frozen-r2/sources-after.json",
+      "bytes": 76572,
+      "sha256": "a43dac9d18c0220f6812fe409b9de83f26ea9777d73f86dc773c3b6f823ed4da"
+    },
+    {
+      "path": "variant-positive140-frozen-r2/audit.json",
+      "bytes": 342,
+      "sha256": "c0528f274be16e5ca221707dbdf095f53b2aeb4fecf4c94ce818e45a22e436fd"
+    },
+    {
+      "path": "variant-positive140-frozen-r2/verification.json",
+      "bytes": 2448,
+      "sha256": "ddd73e61af17d7e1926b392f9e87646878e7891e631510ce4770bb1bed455c31"
+    },
+    {
+      "path": "variant-negative140-frozen-r2/request.json",
+      "bytes": 462,
+      "sha256": "19289742a8e9fb105db3ba410fae6c121227b664793e1c9b62b37b01a3faeb65"
+    },
+    {
+      "path": "variant-negative140-frozen-r2/transition_probe_result.json",
+      "bytes": 210117,
+      "sha256": "d868f575a51757c47cd687db05b1b3862962a137fff100d0abe343054358d3c7"
+    },
+    {
+      "path": "variant-negative140-frozen-r2/transition_probe_preflight.json",
+      "bytes": 5192,
+      "sha256": "90325be703799b1a889a89b71f5c6f826b5b7cdcb64eaf28037654302999e75e"
+    },
+    {
+      "path": "variant-negative140-frozen-r2/experiment_log.jsonl",
+      "bytes": 465582,
+      "sha256": "696532805677ef8e017e392d33d368922c902b07a654a4d3222c03ce799f78d7"
+    },
+    {
+      "path": "variant-negative140-frozen-r2/settings.ini",
+      "bytes": 1398,
+      "sha256": "3194c34b75abbd0a54f05a57aac2c31e0cfa391d6d6ca0c34d0863047fdb2c45"
+    },
+    {
+      "path": "variant-negative140-frozen-r2/sources-before.json",
+      "bytes": 57874,
+      "sha256": "95b21521219b18c1c96657dd6b51c66ad3607dcbd6db76f0b84230917474b72a"
+    },
+    {
+      "path": "variant-negative140-frozen-r2/sources-after.json",
+      "bytes": 76572,
+      "sha256": "e727113a7a3ec015d82af3b947f3fc017c00b74bbfe22476e9c828ac509bc9a4"
+    },
+    {
+      "path": "variant-negative140-frozen-r2/audit.json",
+      "bytes": 343,
+      "sha256": "d06eced7f47401fbcb3c873c3a9fdc2e133e5e4f383c32733d1e53428b7daf5b"
+    },
+    {
+      "path": "variant-negative140-frozen-r2/verification.json",
+      "bytes": 2448,
+      "sha256": "30f739cde12c379fda57245ba75d3e4d5c08c5b55288e746ab28fb212c510cc9"
+    },
+    {
+      "path": "variant-positive280-frozen-r2/request.json",
+      "bytes": 460,
+      "sha256": "6c30c1aac06d572ab6c514978b713b2c09880f80aa3780a1e7b8b7049beb67eb"
+    },
+    {
+      "path": "variant-positive280-frozen-r2/transition_probe_result.json",
+      "bytes": 209389,
+      "sha256": "66dec04069a16bf24b134e4a4c8be0459f3492fb66ccab50b15cd89f0f564ff0"
+    },
+    {
+      "path": "variant-positive280-frozen-r2/transition_probe_preflight.json",
+      "bytes": 5192,
+      "sha256": "90325be703799b1a889a89b71f5c6f826b5b7cdcb64eaf28037654302999e75e"
+    },
+    {
+      "path": "variant-positive280-frozen-r2/experiment_log.jsonl",
+      "bytes": 526434,
+      "sha256": "6b7a5d022b3a2a603346abf1cb1511959086db2ead046da04bac8e4c8a18d405"
+    },
+    {
+      "path": "variant-positive280-frozen-r2/settings.ini",
+      "bytes": 1394,
+      "sha256": "4ec6e08f840ea6f289df9549ccd481823e38e6ab47fdf2d7dafa9452629558f8"
+    },
+    {
+      "path": "variant-positive280-frozen-r2/sources-before.json",
+      "bytes": 57874,
+      "sha256": "d95b57619ac0110799e16c746b6d83f9acdb8d18303ceeb462a2fb7ce8ea11f8"
+    },
+    {
+      "path": "variant-positive280-frozen-r2/sources-after.json",
+      "bytes": 76572,
+      "sha256": "c5d0848dc7e057827925342a7c02b22219c1c682037321dba3d7674206a00969"
+    },
+    {
+      "path": "variant-positive280-frozen-r2/audit.json",
+      "bytes": 343,
+      "sha256": "0ab38e0ab934acf123744c636d1d23b4411c67c428a65ff4cbb4da854597de5c"
+    },
+    {
+      "path": "variant-positive280-frozen-r2/verification.json",
+      "bytes": 2448,
+      "sha256": "78242cbecfe6b4731b23101eec98a445d09c89744a658c4456c68ebab99d16e7"
+    },
+    {
+      "path": "variant-negative280-frozen-r2/request.json",
+      "bytes": 462,
+      "sha256": "7fe61c51dc7ca509999e4869e54915f58b45eafd788a9feefad5174f9903ce7c"
+    },
+    {
+      "path": "variant-negative280-frozen-r2/transition_probe_result.json",
+      "bytes": 210789,
+      "sha256": "6e0b02128cf86af0ca98bb89a23e9b079d54842aba57beca1067b53301b0b236"
+    },
+    {
+      "path": "variant-negative280-frozen-r2/transition_probe_preflight.json",
+      "bytes": 5192,
+      "sha256": "90325be703799b1a889a89b71f5c6f826b5b7cdcb64eaf28037654302999e75e"
+    },
+    {
+      "path": "variant-negative280-frozen-r2/experiment_log.jsonl",
+      "bytes": 519333,
+      "sha256": "fbb56ab8871239267efbda6eef03cb9b89a548c1ef0be5418e322fcdb8af1a61"
+    },
+    {
+      "path": "variant-negative280-frozen-r2/settings.ini",
+      "bytes": 1398,
+      "sha256": "37e03e89c5d7418a6e616aad3c7c4f6dd97eec73808eca59cf1085adc2521b41"
+    },
+    {
+      "path": "variant-negative280-frozen-r2/sources-before.json",
+      "bytes": 57874,
+      "sha256": "d48bd903c0e86df4cac79a34c904381f3cd40900852d41964cc89d857266adc6"
+    },
+    {
+      "path": "variant-negative280-frozen-r2/sources-after.json",
+      "bytes": 76572,
+      "sha256": "c094c83d0f0a95d5c89d0ba1f69c90e1a21fa53b42b786439039730f0e8cfffe"
+    },
+    {
+      "path": "variant-negative280-frozen-r2/audit.json",
+      "bytes": 344,
+      "sha256": "7fb9778bf07f8c2e6c2b8e91a9fe8bc35a4a79ed6536d0f15fcdccca5aaf81f0"
+    },
+    {
+      "path": "variant-negative280-frozen-r2/verification.json",
+      "bytes": 2448,
+      "sha256": "7553fdf41671f0c4026110fbf343a8beca0b9d60b1eccbddd4bd81c34ee8c426"
+    },
+    {
+      "path": "variant-jitter-frozen-r2/request.json",
+      "bytes": 516,
+      "sha256": "99e50f57ea54347bde0d60322839f9a79ed246c9eaa62f0baeaeba79fbc558de"
+    },
+    {
+      "path": "variant-jitter-frozen-r2/transition_probe_result.json",
+      "bytes": 209755,
+      "sha256": "58d9a66876082c3de29d8bcf480493691116dc2d561073d5859fafdf93256d29"
+    },
+    {
+      "path": "variant-jitter-frozen-r2/transition_probe_preflight.json",
+      "bytes": 5192,
+      "sha256": "90325be703799b1a889a89b71f5c6f826b5b7cdcb64eaf28037654302999e75e"
+    },
+    {
+      "path": "variant-jitter-frozen-r2/experiment_log.jsonl",
+      "bytes": 466450,
+      "sha256": "7797f443865621ccb91af6671cdbe976b6df43a7381b2638427c984ec80e2cb0"
+    },
+    {
+      "path": "variant-jitter-frozen-r2/settings.ini",
+      "bytes": 1394,
+      "sha256": "2b5c96ca9373809fe5e55aa538ab700c08df37e9a062c0f0d426501e063250f7"
+    },
+    {
+      "path": "variant-jitter-frozen-r2/sources-before.json",
+      "bytes": 57874,
+      "sha256": "02d3b758e67e59499bc540d1bc6d25842bb49a823a6e42bc8e078ee8d3b40461"
+    },
+    {
+      "path": "variant-jitter-frozen-r2/sources-after.json",
+      "bytes": 76572,
+      "sha256": "ccf20361f6ec70b24bb2ba6a093f239c0806d4a83c5bfefc4b731032395fbaad"
+    },
+    {
+      "path": "variant-jitter-frozen-r2/audit.json",
+      "bytes": 338,
+      "sha256": "cfe2198caf7ba5614850a96e3584b2b7e4b5cc9528ed64a36fa7c322d823c9f0"
+    },
+    {
+      "path": "variant-jitter-frozen-r2/verification.json",
+      "bytes": 2443,
+      "sha256": "2e21fcbcbf29bd91b9ec95ba90c8a6df91aab3a2c74a3e9b66e62c6a9aed987e"
+    },
+    {
+      "path": "variant-last-acq-miss-frozen-r2/request.json",
+      "bytes": 529,
+      "sha256": "95eff7b3a656f926ac90437265207e8766b7ffe702de65ba0b037ee9dffeaabd"
+    },
+    {
+      "path": "variant-last-acq-miss-frozen-r2/transition_probe_result.json",
+      "bytes": 208430,
+      "sha256": "15d5333e55ad6b781061b3bd27aa98493bab2069f7ca9f7847c1ebe499779a7d"
+    },
+    {
+      "path": "variant-last-acq-miss-frozen-r2/transition_probe_preflight.json",
+      "bytes": 5192,
+      "sha256": "90325be703799b1a889a89b71f5c6f826b5b7cdcb64eaf28037654302999e75e"
+    },
+    {
+      "path": "variant-last-acq-miss-frozen-r2/experiment_log.jsonl",
+      "bytes": 426806,
+      "sha256": "b48660d59a3f0dfcaa9bda3cb9587da950b6b0a5bbb46e8cb1ae8729946ca727"
+    },
+    {
+      "path": "variant-last-acq-miss-frozen-r2/settings.ini",
+      "bytes": 1390,
+      "sha256": "fdf571754037093759a8f1dedc6b558619aaa5dc9d2ea2573c3fdf6a2877473d"
+    },
+    {
+      "path": "variant-last-acq-miss-frozen-r2/sources-before.json",
+      "bytes": 57874,
+      "sha256": "f865ac7f1b2ad349b9339a61120fa4b9f95408b30aa16923eaba3d1d95631cab"
+    },
+    {
+      "path": "variant-last-acq-miss-frozen-r2/sources-after.json",
+      "bytes": 76572,
+      "sha256": "68b9c28320ba1cb99de63499ee726e1f54ed4253dd195d7e1f42c1f3b28bdc30"
+    },
+    {
+      "path": "variant-last-acq-miss-frozen-r2/audit.json",
+      "bytes": 343,
+      "sha256": "4f32f1dac695f0076f7ed6229b8060187e21c5c2082802ffc853ed591c223ed1"
+    },
+    {
+      "path": "variant-last-acq-miss-frozen-r2/verification.json",
+      "bytes": 2450,
+      "sha256": "8a7f1c0e70435a9cb5558df2dee68882b4a231c6d82510d4e85ab7613e778cee"
+    },
+    {
+      "path": "variant-incomplete-frozen-r2/request.json",
+      "bytes": 587,
+      "sha256": "07ba6c3dd0ff21542032d7c1065dc7877ba24b298eb0e930f36af41cadccbc27"
+    },
+    {
+      "path": "variant-incomplete-frozen-r2/transition_probe_result.json",
+      "bytes": 207496,
+      "sha256": "230b70d1d08dc94474528668e1ebe9d0c2774612eeda13678310b6f573abadee"
+    },
+    {
+      "path": "variant-incomplete-frozen-r2/transition_probe_preflight.json",
+      "bytes": 5192,
+      "sha256": "90325be703799b1a889a89b71f5c6f826b5b7cdcb64eaf28037654302999e75e"
+    },
+    {
+      "path": "variant-incomplete-frozen-r2/experiment_log.jsonl",
+      "bytes": 483422,
+      "sha256": "a4caa8958eaaf609fae7ad86d46ac4c394af6caa6505f4f5ac4252e73080b966"
+    },
+    {
+      "path": "variant-incomplete-frozen-r2/settings.ini",
+      "bytes": 1194,
+      "sha256": "382a475fe454db3726c39137915f6363bb36958d08344b45cdd7b4d8b1440e17"
+    },
+    {
+      "path": "variant-incomplete-frozen-r2/sources-before.json",
+      "bytes": 57874,
+      "sha256": "af03ad7e98477b6e173175ca7d2d2a19e900e0012db1a3daadfb99d95b185a81"
+    },
+    {
+      "path": "variant-incomplete-frozen-r2/sources-after.json",
+      "bytes": 76572,
+      "sha256": "9833b53322b2f34e3b2bcb11e41197924bb6d34f60674a0e0eb5beb90c0da611"
+    },
+    {
+      "path": "variant-incomplete-frozen-r2/audit.json",
+      "bytes": 339,
+      "sha256": "1b950bef440c3dc1b5ff66986c088e7d025fe2ad29653daba1d644bddfa79501"
+    },
+    {
+      "path": "variant-incomplete-frozen-r2/verification.json",
+      "bytes": 2447,
+      "sha256": "7ff056272e839fb23f2a87256c7afd8248f543ab061accc5e0b5ba1f86b114f0"
+    },
+    {
+      "path": "variant-drift80-frozen-r2/request.json",
+      "bytes": 657,
+      "sha256": "2bf3d9a1acff37e1f727000e366102af662d32861294771bda3478ee19d43ca4"
+    },
+    {
+      "path": "variant-drift80-frozen-r2/transition_probe_result.json",
+      "bytes": 209949,
+      "sha256": "edbb277f6824c0886bfee59427d48f720aa0217e36e975e2912e34d4383f488b"
+    },
+    {
+      "path": "variant-drift80-frozen-r2/transition_probe_preflight.json",
+      "bytes": 5192,
+      "sha256": "90325be703799b1a889a89b71f5c6f826b5b7cdcb64eaf28037654302999e75e"
+    },
+    {
+      "path": "variant-drift80-frozen-r2/experiment_log.jsonl",
+      "bytes": 432226,
+      "sha256": "03d16d2d21dae069b1b62d78b3d78f1e35dc375dee843f51cac9ada5895a5699"
+    },
+    {
+      "path": "variant-drift80-frozen-r2/settings.ini",
+      "bytes": 1194,
+      "sha256": "382a475fe454db3726c39137915f6363bb36958d08344b45cdd7b4d8b1440e17"
+    },
+    {
+      "path": "variant-drift80-frozen-r2/sources-before.json",
+      "bytes": 57874,
+      "sha256": "4bd5f0e99ae71968bdcd377917939f33c64d8fb3ba7ba109238714e6ee111432"
+    },
+    {
+      "path": "variant-drift80-frozen-r2/sources-after.json",
+      "bytes": 76572,
+      "sha256": "33ef23ee8adfb6a5aea140a6fcff78f512a478fc9d1326d4af4002adc04f3345"
+    },
+    {
+      "path": "variant-drift80-frozen-r2/audit.json",
+      "bytes": 339,
+      "sha256": "8175cd3242b5a487fe98f707411602202bad665e4af79e7db321712a200d11ed"
+    },
+    {
+      "path": "variant-drift80-frozen-r2/verification.json",
+      "bytes": 2444,
+      "sha256": "8bb2489af45f32990840053be2830cd786b5badbcc78bfc42fc6a82b5d5fadf2"
+    },
+    {
+      "path": "variant-hitch240-frozen-r2/request.json",
+      "bytes": 629,
+      "sha256": "32561a71ee724d5f7fd978e6f92fa5e18ecc33c9a5550c27de4213118fd5670c"
+    },
+    {
+      "path": "variant-hitch240-frozen-r2/transition_probe_result.json",
+      "bytes": 207753,
+      "sha256": "32f55cb7e7385a6d8fb270bb2c0d4ff58d4ef0f0a4776d810126db966bb16803"
+    },
+    {
+      "path": "variant-hitch240-frozen-r2/transition_probe_preflight.json",
+      "bytes": 5192,
+      "sha256": "90325be703799b1a889a89b71f5c6f826b5b7cdcb64eaf28037654302999e75e"
+    },
+    {
+      "path": "variant-hitch240-frozen-r2/experiment_log.jsonl",
+      "bytes": 432252,
+      "sha256": "5bcd7cb4fc0de2808bb8ba7a4c4f1efc12827a5d1f583efb6e21fcfdaa6c3995"
+    },
+    {
+      "path": "variant-hitch240-frozen-r2/settings.ini",
+      "bytes": 1194,
+      "sha256": "382a475fe454db3726c39137915f6363bb36958d08344b45cdd7b4d8b1440e17"
+    },
+    {
+      "path": "variant-hitch240-frozen-r2/sources-before.json",
+      "bytes": 57874,
+      "sha256": "d7d3ad9e0a26e724052b1e0fe2ef3a54d74cdb9acad68defb634056e585395ce"
+    },
+    {
+      "path": "variant-hitch240-frozen-r2/sources-after.json",
+      "bytes": 76572,
+      "sha256": "0c610b1b44e855cfa5a99aee8bb300649cde487b82033f3230f987c896f27c5d"
+    },
+    {
+      "path": "variant-hitch240-frozen-r2/audit.json",
+      "bytes": 338,
+      "sha256": "aeb542470e7e916a067083339db0f2b8f2ea96fb67f30ac7c4c747aefeb32c15"
+    },
+    {
+      "path": "variant-hitch240-frozen-r2/verification.json",
+      "bytes": 2445,
+      "sha256": "9c74538816f2283547ccaac8cccc07d46687ee38a5dc5219183f608fad6fbea9"
+    },
+    {
+      "path": "variant-verify-failure-frozen-r2/request.json",
+      "bytes": 528,
+      "sha256": "e4cb0dabcda2fbd8ec21dc3e28ea600903bc23b6959cfa6bf227678ceee88022"
+    },
+    {
+      "path": "variant-verify-failure-frozen-r2/transition_probe_result.json",
+      "bytes": 208324,
+      "sha256": "48e2ca43997b21690b8513943ba8002af23230e1b81ff1cf9a12b4f5eb35c0d8"
+    },
+    {
+      "path": "variant-verify-failure-frozen-r2/transition_probe_preflight.json",
+      "bytes": 5192,
+      "sha256": "90325be703799b1a889a89b71f5c6f826b5b7cdcb64eaf28037654302999e75e"
+    },
+    {
+      "path": "variant-verify-failure-frozen-r2/experiment_log.jsonl",
+      "bytes": 472804,
+      "sha256": "4aa8dc4aaf4e5737279f1a730556b14886183de8f8cad28c175750168781521a"
+    },
+    {
+      "path": "variant-verify-failure-frozen-r2/settings.ini",
+      "bytes": 1386,
+      "sha256": "c131e1a4700c0cf1646dbe8c2cac7f85a1c53205f9f981868f3d85a1e3fe6e68"
+    },
+    {
+      "path": "variant-verify-failure-frozen-r2/sources-before.json",
+      "bytes": 57874,
+      "sha256": "b1725a48510cfc0fbe9cc460e6366f43a49b82d4adfa9dba98112f0aee070e43"
+    },
+    {
+      "path": "variant-verify-failure-frozen-r2/sources-after.json",
+      "bytes": 76572,
+      "sha256": "0635dfb0522d9c70371268214dc3e9d7c7edce3e8711699f3d0f30afd9d5ad5e"
+    },
+    {
+      "path": "variant-verify-failure-frozen-r2/audit.json",
+      "bytes": 347,
+      "sha256": "242d35a0cfe2803855cb00b64671f49acb7a2baa5416c71a66b1460a7f6dd542"
+    },
+    {
+      "path": "variant-verify-failure-frozen-r2/verification.json",
+      "bytes": 2451,
+      "sha256": "fe0e1d8767084b945ce4d19049d0c7b761987a02e9357e533d63651602ba905d"
+    }
+  ],
+  "tools": [
+    {
+      "path": "run_case.ps1",
+      "sha256": "d365e5d255e882c177fa4b272d988464320a7376234ccf9e6ecd4cffb2fec6a3"
+    },
+    {
+      "path": "run_frozen_matrix.ps1",
+      "sha256": "61e5157ab2369a0a9560d5dda0d1d876398d5c1a58afd9a2b2e6a1c28e44bcd2"
+    },
+    {
+      "path": "capture_sources.py",
+      "sha256": "050127e32bfbf0473bb852e3be86e9f7406cf34ab10943e17ea10e9882424064"
+    },
+    {
+      "path": "audit_case.py",
+      "sha256": "ceb29e75755c7dba11dac1aa24d8f75880ed54c99bb0efc74eabc74f277f6948"
+    },
+    {
+      "path": "test_auditor.py",
+      "sha256": "43f23c986034acd91c6a17323eba29f5626191cbf2240164508045683a874063"
+    },
+    {
+      "path": "transition_probe.gml",
+      "sha256": "60873dd011e905a9314e368e30e2160f6685abe089b26c07df4661c40c613188"
+    },
+    {
+      "path": "test_partition.cjs",
+      "sha256": "2ae97ba1263e30c7272fcb3308199250e7ee29f8a815bebba151c8d1661c1d27"
+    },
+    {
+      "path": "final_audit.py",
+      "sha256": "53e59bbc28735d7974bf415727d3c4f20e73613cc474ded22fc4c1fd2140ff4e"
+    }
+  ],
+  "scope": "One cold-start keyboard chart, scheduled technical inputs; no people or physical latency measurement"
+}

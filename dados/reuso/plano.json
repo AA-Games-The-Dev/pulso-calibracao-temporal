@@ -1,0 +1,72 @@
+{
+  "schema": "pulso-holdout-policy-v1",
+  "seed": 181118,
+  "replications_per_case": 1000,
+  "holdout_layout": {
+    "lanes": 4,
+    "blocks": 4,
+    "notes_per_block": 4
+  },
+  "noise_uniform_ms": [
+    -12,
+    12
+  ],
+  "candidate_ms": 140,
+  "previous_ms": 0,
+  "followup_metric": "absolute difference from the programmed bias in a later segment, in ms",
+  "policy_if_passing": "use the frozen candidate in the next segment",
+  "policy_if_refused": "keep the previous offset in the next segment",
+  "comparator": "always use the same frozen candidate",
+  "cadence_ms": 16.666666666666668,
+  "description": "Component assay with both policies given the same frozen candidate. No estimation, game loop, physical input, or INI write. Same per-replication holdout noise across cases. Follow-up truth is fixed prospectively and invisible to the decision.",
+  "cases": [
+    {
+      "id": "stable",
+      "holdout_bias_ms": 140,
+      "followup_bias_ms": 140,
+      "miss_indices": []
+    },
+    {
+      "id": "reversal_persists",
+      "holdout_bias_ms": 0,
+      "followup_bias_ms": 0,
+      "miss_indices": []
+    },
+    {
+      "id": "reversal_temporary",
+      "holdout_bias_ms": 0,
+      "followup_bias_ms": 140,
+      "miss_indices": []
+    },
+    {
+      "id": "reversal_after_gate",
+      "holdout_bias_ms": 140,
+      "followup_bias_ms": 0,
+      "miss_indices": []
+    },
+    {
+      "id": "boundary_below",
+      "holdout_bias_ms": 118,
+      "followup_bias_ms": 118,
+      "miss_indices": []
+    },
+    {
+      "id": "boundary_above",
+      "holdout_bias_ms": 112,
+      "followup_bias_ms": 112,
+      "miss_indices": []
+    },
+    {
+      "id": "stable_five_misses",
+      "holdout_bias_ms": 140,
+      "followup_bias_ms": 140,
+      "miss_indices": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ]
+    }
+  ]
+}

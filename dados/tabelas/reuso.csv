@@ -1,0 +1,8 @@
+﻿cenario,id,aceitos,validacao,direto
+Viés estável,stable,1000,0,0
+Queda persistente,reversal_persists,0,0,140
+Queda temporária,reversal_temporary,0,140,0
+Queda após o teste,reversal_after_gate,1000,140,140
+Resíduo de 22 ms,boundary_below,869,34.576,22
+Resíduo de 28 ms,boundary_above,128,101.248,28
+Cinco notas perdidas,stable_five_misses,0,140,0

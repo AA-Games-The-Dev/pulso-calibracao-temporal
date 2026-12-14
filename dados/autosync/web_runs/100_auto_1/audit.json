@@ -1,0 +1,244 @@
+{
+  "path": "100_auto_1",
+  "attempt": "rr_4005581654000_846670865_attempt_1",
+  "session": "rr_4005581654000_846670865",
+  "valid": true,
+  "method": "auto",
+  "requested_ms": 100,
+  "offset": 110.66666666666742,
+  "session_result_applied": true,
+  "persistence": "session_only_memory",
+  "internal_B": 5.000000000003638,
+  "decision_stage": 2,
+  "holdout_validation": {
+    "evaluated": true,
+    "passed": true,
+    "reason": "ok",
+    "errors": [],
+    "rule_kind": "engineering_provisional",
+    "source": "human_manual_input",
+    "context_fingerprinted": false,
+    "context_has_declared_device_id": false,
+    "context_has_declared_presentation_id": false,
+    "context_persistence_eligible": false,
+    "context_identity_source": "declared",
+    "context_hardware_verified": false,
+    "calibration_context_contract_id": "model_v8_transition_study_v1|audio:88:gms_group_compressed_v1:66a1db17cd5f6ba1a83d7c0f1ec023c72729f1c21db0606a66c02ac8b69ad500|player:38:participant:rr_4005581654000_846670865|output:0:|presentation:0:|input:47:pilot_keyboard_step_polling_v1|keys:68,70,74,75|timing:13:target_fps:60",
+    "device_context_id": "",
+    "presentation_context_id": "",
+    "player_context_id": "participant:rr_4005581654000_846670865",
+    "holdout_note_count": 16,
+    "holdout_outcome_count": 16,
+    "numeric_sample_count": 16,
+    "signed_median_ms": -5.000000000003638,
+    "absolute_median_ms": 5.000000000003638,
+    "robust_sigma_ms": 3.953599999996404,
+    "maximum_lane_absolute_median_ms": 6.500000000003638,
+    "maximum_block_absolute_median_ms": 7.666666666664241,
+    "block_median_span_ms": 4.999999999992724,
+    "frame_ratio_median": 1.02,
+    "maximum_single_step_ms": 17,
+    "maximum_single_step_ratio": 1.02,
+    "hitch_count": 0,
+    "hitch_rate_percent": 0,
+    "pg_rate_percent": 100,
+    "miss_rate_percent": 0,
+    "pg_wilson_lower_percent": 80.63865817272801,
+    "miss_wilson_upper_percent": 19.361341827271993,
+    "input_miss_count": 0,
+    "automatic_miss_count": 0,
+    "maximum_absolute_median_ms": 25,
+    "maximum_robust_sigma_ms": 35,
+    "minimum_numeric_samples_per_lane": 2,
+    "maximum_lane_absolute_median_limit_ms": 35,
+    "temporal_block_count": 4,
+    "minimum_numeric_samples_per_block": 2,
+    "maximum_block_absolute_median_limit_ms": 35,
+    "maximum_block_median_span_ms": 40,
+    "hitch_ratio_threshold": 2.5,
+    "maximum_hitch_rate_percent": 10,
+    "maximum_median_frame_ratio": 1.5,
+    "maximum_single_step_limit_ms": 200,
+    "input_context_id": "pilot_keyboard_step_polling_v1|keys:68,70,74,75",
+    "timing_context_id": "target_fps:60",
+    "maximum_miss_rate_percent": 25,
+    "minimum_pg_rate_percent": 75,
+    "minimum_pg_wilson_lower_percent": 50,
+    "maximum_miss_wilson_upper_percent": 50,
+    "minimum_numeric_samples": 8,
+    "initial_music_offset_ms": 0,
+    "candidate_offset_ms": 110.66666666666742,
+    "candidate_correction_ms": 110.66666666666742,
+    "holdout_tested_music_component_ms": 110.66666666666742,
+    "candidate_snapshot_error_ms": 0,
+    "candidate_snapshot_tolerance_ms": 0.5,
+    "candidate_snapshot_matches_pending": true,
+    "association_gate_max_correction_ms": 320,
+    "boundary_gap_ms": 2614,
+    "boundary_required_gap_ms": 2100,
+    "boundary_valid": true,
+    "timeline_mismatch_count": 0,
+    "association_mismatch_count": 0,
+    "lane_timing_stats": [
+      {
+        "lane": 0,
+        "timing_stats": {
+          "sample_count": 4,
+          "signed_mean_ms": -5.916666666667879,
+          "signed_median_ms": -6.166666666664241,
+          "absolute_mean_ms": 5.916666666667879,
+          "absolute_median_ms": 6.166666666664241,
+          "standard_deviation_ms": 2.373171810979149,
+          "signed_mad_ms": 1.5,
+          "robust_sigma_ms": 2.2239,
+          "j_general_ms": 1.749999999996362,
+          "jitter_ms": 1.5
+        }
+      },
+      {
+        "lane": 1,
+        "timing_stats": {
+          "sample_count": 3,
+          "signed_mean_ms": -6.7777777777810115,
+          "signed_median_ms": -6.333333333335759,
+          "absolute_mean_ms": 6.7777777777810115,
+          "absolute_median_ms": 6.333333333335759,
+          "standard_deviation_ms": 1.3966450099984862,
+          "signed_mad_ms": 1,
+          "robust_sigma_ms": 1.4826,
+          "j_general_ms": 1.1111111111119196,
+          "jitter_ms": 1
+        }
+      },
+      {
+        "lane": 2,
+        "timing_stats": {
+          "sample_count": 4,
+          "signed_mean_ms": -7.333333333335759,
+          "signed_median_ms": -6.500000000003638,
+          "absolute_mean_ms": 9,
+          "absolute_median_ms": 6.666666666664241,
+          "standard_deviation_ms": 8.540751983542659,
+          "signed_mad_ms": 6.666666666664241,
+          "robust_sigma_ms": 9.883999999996403,
+          "j_general_ms": 5.833333333332121,
+          "jitter_ms": 6.666666666664241
+        }
+      },
+      {
+        "lane": 3,
+        "timing_stats": {
+          "sample_count": 5,
+          "signed_mean_ms": -0.8666666666715173,
+          "signed_median_ms": -2.3333333333357587,
+          "absolute_mean_ms": 3.133333333331393,
+          "absolute_median_ms": 3,
+          "standard_deviation_ms": 3.493486001749662,
+          "signed_mad_ms": 2.3333333333357587,
+          "robust_sigma_ms": 3.4594000000035954,
+          "j_general_ms": 1.4666666666656965,
+          "jitter_ms": 2.3333333333357587
+        }
+      }
+    ],
+    "block_timing_stats": [
+      {
+        "block": 0,
+        "timing_stats": {
+          "sample_count": 4,
+          "signed_mean_ms": -2.0833333333375776,
+          "signed_median_ms": -2.6666666666715173,
+          "absolute_mean_ms": 3.750000000001819,
+          "absolute_median_ms": 3.1666666666642413,
+          "standard_deviation_ms": 3.4751099103311995,
+          "signed_mad_ms": 1.999999999996362,
+          "robust_sigma_ms": 2.9651999999946064,
+          "j_general_ms": 1.0833333333303017,
+          "jitter_ms": 1.999999999996362
+        }
+      },
+      {
+        "block": 1,
+        "timing_stats": {
+          "sample_count": 4,
+          "signed_mean_ms": -4.666666666671517,
+          "signed_median_ms": -3.8333333333393966,
+          "absolute_mean_ms": 4.666666666671517,
+          "absolute_median_ms": 3.8333333333393966,
+          "standard_deviation_ms": 2.4608038433723975,
+          "signed_mad_ms": 1.1666666666678793,
+          "robust_sigma_ms": 1.7297000000017977,
+          "j_general_ms": 2,
+          "jitter_ms": 1.1666666666678793
+        }
+      },
+      {
+        "block": 2,
+        "timing_stats": {
+          "sample_count": 4,
+          "signed_mean_ms": -6.416666666669698,
+          "signed_median_ms": -5.666666666667879,
+          "absolute_mean_ms": 9.083333333330302,
+          "absolute_median_ms": 5.666666666667879,
+          "standard_deviation_ms": 8.873728390900125,
+          "signed_mad_ms": 5.666666666660603,
+          "robust_sigma_ms": 8.40139999999101,
+          "j_general_ms": 3.750000000001819,
+          "jitter_ms": 5.666666666660603
+        }
+      },
+      {
+        "block": 3,
+        "timing_stats": {
+          "sample_count": 4,
+          "signed_mean_ms": -6.25,
+          "signed_median_ms": -7.666666666664241,
+          "absolute_mean_ms": 6.416666666664241,
+          "absolute_median_ms": 7.666666666664241,
+          "standard_deviation_ms": 4.030267429779243,
+          "signed_mad_ms": 1.8333333333357587,
+          "robust_sigma_ms": 2.7181000000035955,
+          "j_general_ms": 3.0833333333357587,
+          "jitter_ms": 1.8333333333357587
+        }
+      }
+    ]
+  },
+  "dispatch_ms": {
+    "n": 99,
+    "min": 0,
+    "median": 6.666666666666515,
+    "max": 10.66666666666788
+  },
+  "gml_minus_dom_ms": {
+    "n": 99,
+    "min": 0.0,
+    "median": 8.0,
+    "max": 29.33333333333303
+  },
+  "gml_minus_chart_ms": {
+    "n": 99,
+    "min": 100,
+    "median": 111.66666666666606,
+    "max": 130.33333333332848
+  },
+  "observed_steps_ms": {
+    "n": 4001,
+    "min": 16,
+    "median": 17,
+    "max": 34
+  },
+  "nkeys": 99,
+  "export_sha256": "c86979a30d5282975c63b631d512f19e68a65b6ff2db637bd8ea678f0e73792f",
+  "chrome": "158.0.8127.107",
+  "autosync": {
+    "offset": 0,
+    "eligible": 0,
+    "omitted": 0,
+    "partial": 0,
+    "blocks": 0,
+    "rejections": 0,
+    "history": [],
+    "block_log": []
+  }
+}

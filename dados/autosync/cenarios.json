@@ -1,0 +1,128 @@
+[
+  {
+    "case_id": "fixed_p0",
+    "known_bias_ms": 0,
+    "tier": "full",
+    "fps_pattern": [
+      60
+    ],
+    "timing_context_id": "fixed_60_fps",
+    "expected_outcome": "persist",
+    "expected_correction_ms": 0
+  },
+  {
+    "case_id": "fixed_p40",
+    "known_bias_ms": 40,
+    "tier": "full",
+    "fps_pattern": [
+      60
+    ],
+    "timing_context_id": "fixed_60_fps",
+    "expected_outcome": "persist",
+    "expected_correction_ms": 40
+  },
+  {
+    "case_id": "fixed_m40",
+    "known_bias_ms": -40,
+    "tier": "full",
+    "fps_pattern": [
+      60
+    ],
+    "timing_context_id": "fixed_60_fps",
+    "expected_outcome": "persist",
+    "expected_correction_ms": -40
+  },
+  {
+    "case_id": "fixed_p80",
+    "known_bias_ms": 80,
+    "tier": "full",
+    "fps_pattern": [
+      60
+    ],
+    "timing_context_id": "fixed_60_fps",
+    "expected_outcome": "persist",
+    "expected_correction_ms": 80
+  },
+  {
+    "case_id": "fixed_m80",
+    "known_bias_ms": -80,
+    "tier": "full",
+    "fps_pattern": [
+      60
+    ],
+    "timing_context_id": "fixed_60_fps",
+    "expected_outcome": "persist",
+    "expected_correction_ms": -80
+  },
+  {
+    "case_id": "fixed_p100",
+    "known_bias_ms": 100,
+    "tier": "full",
+    "fps_pattern": [
+      60
+    ],
+    "timing_context_id": "fixed_60_fps",
+    "expected_outcome": "persist",
+    "expected_correction_ms": 100
+  },
+  {
+    "case_id": "fixed_m100",
+    "known_bias_ms": -100,
+    "tier": "full",
+    "fps_pattern": [
+      60
+    ],
+    "timing_context_id": "fixed_60_fps",
+    "expected_outcome": "persist",
+    "expected_correction_ms": -100
+  },
+  {
+    "case_id": "jitter_p40",
+    "known_bias_ms": 40,
+    "jitter_pattern_ms": [
+      -8,
+      0,
+      8,
+      0
+    ],
+    "tier": "full",
+    "fps_pattern": [
+      60
+    ],
+    "timing_context_id": "fixed_60_fps",
+    "expected_outcome": "persist",
+    "expected_correction_ms": 40
+  },
+  {
+    "case_id": "outliers_p40",
+    "known_bias_ms": 40,
+    "outlier_every_n": 5,
+    "outlier_offset_ms": 70,
+    "outlier_alternating": true,
+    "outlier_apply_to_holdout": false,
+    "tier": "full",
+    "fps_pattern": [
+      60
+    ],
+    "timing_context_id": "fixed_60_fps",
+    "expected_outcome": "persist",
+    "expected_correction_ms": 40
+  },
+  {
+    "case_id": "shift_p40",
+    "known_bias_ms": 40,
+    "holdout_shift_ms": 60,
+    "expected_outcome": "holdout_reject",
+    "expected_error": "mediana_residual_acima_do_limite",
+    "expected_errors_exact": [
+      "mediana_residual_acima_do_limite",
+      "mediana_residual_por_lane_acima_do_limite",
+      "mediana_residual_por_bloco_acima_do_limite"
+    ],
+    "tier": "full",
+    "fps_pattern": [
+      60
+    ],
+    "timing_context_id": "fixed_60_fps"
+  }
+]

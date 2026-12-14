@@ -1,0 +1,283 @@
+[
+  {
+    "case_id": "baseline_negative_300_fps60",
+    "tier": "full",
+    "known_bias_ms": -300,
+    "expected_outcome": "persist",
+    "expected_correction_ms": -300,
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "baseline_zero_fps60",
+    "tier": "full",
+    "known_bias_ms": 0,
+    "expected_outcome": "persist",
+    "expected_correction_ms": 0,
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "baseline_positive_300_fps60",
+    "tier": "full",
+    "known_bias_ms": 300,
+    "expected_outcome": "persist",
+    "expected_correction_ms": 300,
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "jitter_moderate_positive_140",
+    "tier": "quick",
+    "known_bias_ms": 140,
+    "expected_outcome": "persist",
+    "expected_correction_ms": 140,
+    "jitter_pattern_ms": [-20, -10, 0, 10, 20, 10, 0, -10],
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "acquisition_outliers_twenty_percent_holdout_clean",
+    "tier": "quick",
+    "known_bias_ms": 140,
+    "expected_outcome": "persist",
+    "expected_correction_ms": 140,
+    "jitter_pattern_ms": [-8, 0, 8, 0],
+    "outlier_every_n": 5,
+    "outlier_offset_ms": 70,
+    "outlier_alternating": true,
+    "outlier_apply_to_holdout": false,
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "holdout_lane_concentrated_outliers_rejected",
+    "tier": "quick",
+    "known_bias_ms": 140,
+    "expected_outcome": "holdout_reject",
+    "expected_error": "mediana_residual_por_lane_acima_do_limite",
+    "expected_errors_exact": [
+      "mediana_residual_por_lane_acima_do_limite"
+    ],
+    "jitter_pattern_ms": [-8, 0, 8, 0],
+    "holdout_lane_bias_ms": [0, 0, 70, 0],
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "gradual_drift_eighty_ms_rejected",
+    "tier": "full",
+    "known_bias_ms": 100,
+    "expected_outcome": "holdout_reject",
+    "expected_error": "mediana_residual_acima_do_limite",
+    "expected_errors_exact": [
+      "mediana_residual_acima_do_limite",
+      "mediana_residual_por_lane_acima_do_limite",
+      "mediana_residual_por_bloco_acima_do_limite"
+    ],
+    "drift_start_ms": 0,
+    "drift_end_ms": 80,
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "holdout_miss_at_twenty_five_percent",
+    "tier": "quick",
+    "known_bias_ms": 140,
+    "expected_outcome": "persist",
+    "expected_correction_ms": 140,
+    "holdout_miss_every_n": 4,
+    "holdout_miss_phase": 0,
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "holdout_shift_sixty_ms_rejected",
+    "tier": "quick",
+    "known_bias_ms": 140,
+    "expected_outcome": "holdout_reject",
+    "expected_error": "mediana_residual_acima_do_limite",
+    "expected_errors_exact": [
+      "mediana_residual_acima_do_limite",
+      "mediana_residual_por_lane_acima_do_limite",
+      "mediana_residual_por_bloco_acima_do_limite"
+    ],
+    "holdout_shift_ms": 60,
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "holdout_lane_cancellation_rejected",
+    "tier": "quick",
+    "known_bias_ms": 140,
+    "expected_outcome": "holdout_reject",
+    "expected_error": "dispersao_residual_acima_do_limite",
+    "expected_errors_exact": [
+      "dispersao_residual_acima_do_limite",
+      "mediana_residual_por_lane_acima_do_limite"
+    ],
+    "holdout_lane_bias_ms": [40, -40, -40, 40],
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "holdout_miss_above_limit_rejected",
+    "tier": "quick",
+    "known_bias_ms": 140,
+    "expected_outcome": "holdout_reject",
+    "expected_error": "taxa_de_miss_acima_do_limite",
+    "expected_errors_exact": [
+      "taxa_de_miss_acima_do_limite",
+      "taxa_perfect_great_abaixo_do_limite",
+      "limite_wilson_perfect_great_abaixo_do_minimo",
+      "limite_wilson_miss_acima_do_maximo"
+    ],
+    "holdout_miss_every_n": 3,
+    "holdout_miss_phase": 0,
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "persistence_failure_rolls_back",
+    "tier": "quick",
+    "known_bias_ms": 140,
+    "initial_offset_auto_ms": 37,
+    "initial_offset_music_ms": 0,
+    "expected_outcome": "persistence_rollback",
+    "expected_error": "ini_write_verification_failed_rollback_ok",
+    "force_persistence_verification_failure": true,
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "loaded_offset_revalidation_incomplete_rejected",
+    "tier": "full",
+    "known_bias_ms": 140,
+    "initial_offset_ms": 140,
+    "expected_outcome": "holdout_reject",
+    "expected_error": "revalidacao_offset_carregado_incompleta",
+    "expected_errors_exact": [
+      "revalidacao_offset_carregado_incompleta"
+    ],
+    "outlier_every_n": 3,
+    "outlier_phase": 2,
+    "outlier_offset_ms": 250,
+    "outlier_alternating": true,
+    "outlier_apply_to_holdout": false,
+    "fps_pattern": [
+      60
+    ],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "request_positive_301_rejected",
+    "tier": "quick",
+    "known_bias_ms": 301,
+    "expected_outcome": "request_rejected",
+    "expected_error": "known_bias_fora_da_faixa_declarada",
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "fixed_fps30",
+    "tier": "quick",
+    "known_bias_ms": 140,
+    "expected_outcome": "persist",
+    "expected_correction_ms": 140,
+    "fps_pattern": [30],
+    "timing_context_id": "fixed_30_fps"
+  },
+  {
+    "case_id": "fixed_fps120",
+    "tier": "quick",
+    "known_bias_ms": 140,
+    "expected_outcome": "persist",
+    "expected_correction_ms": 140,
+    "fps_pattern": [120],
+    "timing_context_id": "fixed_120_fps"
+  },
+  {
+    "case_id": "target_fps_transitions_30_120",
+    "tier": "full",
+    "known_bias_ms": 140,
+    "expected_outcome": "persist",
+    "expected_correction_ms": 140,
+    "fps_pattern": [30, 120],
+    "fps_change_every_notes": 4,
+    "timing_context_id": "variable_30_120_fps"
+  },
+  {
+    "case_id": "stale_negative_300_recovers_to_positive_300",
+    "tier": "quick",
+    "known_bias_ms": 300,
+    "initial_offset_ms": -300,
+    "expected_outcome": "persist",
+    "expected_correction_ms": 300,
+    "expected_loaded_offset_quarantined": true,
+    "truth_tolerance_ms": 25,
+    "reference_tolerance_ms": 20,
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "loaded_matching_offset_is_revalidated",
+    "tier": "full",
+    "known_bias_ms": 140,
+    "initial_offset_ms": 140,
+    "expected_outcome": "revalidation_confirmed",
+    "expected_correction_ms": 140,
+    "expected_loaded_offset_revalidated": true,
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "holdout_single_extreme_step_rejected",
+    "tier": "quick",
+    "known_bias_ms": 140,
+    "expected_outcome": "holdout_reject",
+    "expected_error": "step_individual_acima_da_janela_de_julgamento",
+    "expected_errors_exact": [
+      "step_individual_acima_da_janela_de_julgamento"
+    ],
+    "forced_holdout_hitch_ms": 220,
+    "forced_holdout_hitch_frames": 1,
+    "fps_pattern": [60],
+    "timing_context_id": "single_extreme_step_220ms_60fps"
+  },
+  {
+    "case_id": "holdout_repeated_hitches_rejected",
+    "tier": "full",
+    "known_bias_ms": 140,
+    "expected_outcome": "holdout_reject",
+    "expected_error": "taxa_de_hitches_acima_do_limite",
+    "expected_errors_exact": [
+      "taxa_de_hitches_acima_do_limite"
+    ],
+    "forced_holdout_hitch_ms": 55,
+    "forced_holdout_hitch_frames": 60,
+    "fps_pattern": [60],
+    "timing_context_id": "forced_holdout_hitches_60fps"
+  },
+  {
+    "case_id": "no_device_id_applies_session_only",
+    "tier": "quick",
+    "known_bias_ms": 140,
+    "device_context_id": "",
+    "presentation_context_id": "technical_validation_runner_presentation",
+    "expected_outcome": "session_only",
+    "expected_correction_ms": 140,
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  },
+  {
+    "case_id": "no_presentation_id_applies_session_only",
+    "tier": "quick",
+    "known_bias_ms": 140,
+    "device_context_id": "technical_validation_runner_output",
+    "presentation_context_id": "",
+    "expected_outcome": "session_only",
+    "expected_correction_ms": 140,
+    "fps_pattern": [60],
+    "timing_context_id": "fixed_60_fps"
+  }
+]

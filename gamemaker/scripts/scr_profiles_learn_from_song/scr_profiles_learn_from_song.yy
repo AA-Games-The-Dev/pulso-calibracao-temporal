@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_profiles_learn_from_song",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_profiles_learn_from_song",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

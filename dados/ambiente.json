@@ -1,0 +1,222 @@
+{
+  "conferencia": "2026-12-14",
+  "escopo": "Matriz de 31/07/2026 e suplemento de 04/12/2026 no Windows.",
+  "computador": {
+    "processador": "AMD Ryzen 7 5700X3D",
+    "nucleos_fisicos": 8,
+    "processadores_logicos": 16,
+    "ram_instalada_GiB": 32,
+    "modulos_GiB": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "ram_visivel_ao_windows_GiB_em_14_12": 31.93,
+    "placa_mae": "MSI MPG B550 GAMING PLUS",
+    "gpu_instalada": "NVIDIA GeForce RTX 4060 Ti",
+    "fontes": [
+      "WinSAT, avaliação inicial de 09/12/2024, Formal.Assessment (Initial).WinSAT.xml, campos ProcessorName, NumCores, Memory, DIMM/SizeInKB e Graphics/AdapterDescription.",
+      "Inventário CIM de 14/12/2026, Win32_Processor, Win32_PhysicalMemory, Win32_ComputerSystem, Win32_BaseBoard e Win32_VideoController.",
+      "Log System, Kernel-Processor-Power 55, registros 91095 a 91110 de 18/07 e 119476 a 119491 de 04/12, 16 processadores lógicos."
+    ],
+    "limite": "Não há séries de memória livre, utilização por núcleo, afinidade do processo ou identificação da placa usada em cada quadro."
+  },
+  "windows": {
+    "arquitetura": "x64",
+    "versao": "Windows 11",
+    "inventario_em_14_12": "Windows 11 Home 25H2, 26200.9711",
+    "fontes_inventario": [
+      "Win32_OperatingSystem",
+      "CurrentVersion, DisplayVersion, CurrentBuild e UBR"
+    ],
+    "fonte_historica": "Log System do computador. EventLog 6009 informa a compilação do Windows. Kernel-General 12 fornece a revisão pelo campo QfeVersion. WindowsUpdateClient 19 registra a versão completa. A versão do PowerShell em cada manifesto corrobora o número de revisão.",
+    "julho": {
+      "compilacao": "26200.8875",
+      "atualizacao": "KB5101650",
+      "data": "2026-07-16",
+      "registro_atualizacao": 90737
+    },
+    "dezembro": {
+      "compilacao": "26200.9711",
+      "atualizacao": "KB5127648",
+      "data": "2026-10-14",
+      "registro_atualizacao": 108563,
+      "driver_nvidia_instalado_em_25_11": "32.0.16.1088",
+      "registro_driver": 117175
+    },
+    "registros_por_inicializacao": [
+      {
+        "data_local": "2026-07-18",
+        "EventLog_6009": 91060,
+        "Kernel_General_12": 91057,
+        "Kernel_Boot_153": 91063,
+        "Hyper_V_Hypervisor_1": 91070,
+        "TPM_WMI_1808": 91196
+      },
+      {
+        "data_local": "2026-08-03",
+        "EventLog_6009": 93462,
+        "Kernel_General_12": 93468,
+        "Kernel_Boot_153": 93470,
+        "Hyper_V_Hypervisor_1": 93477,
+        "TPM_WMI_1808": 93637
+      },
+      {
+        "data_local": "2026-12-01",
+        "EventLog_6009": 118581,
+        "Kernel_General_12": 118587,
+        "Kernel_Boot_153": 118589,
+        "Hyper_V_Hypervisor_1": 118596,
+        "TPM_WMI_1808": 118806
+      },
+      {
+        "data_local": "2026-12-04",
+        "EventLog_6009": 119426,
+        "Kernel_General_12": 119419,
+        "Kernel_Boot_153": 119421,
+        "Hyper_V_Hypervisor_1": 119431,
+        "TPM_WMI_1808": 119633
+      }
+    ]
+  },
+  "virtualizacao": {
+    "pulso": "Execução local no Windows do computador físico, com o hipervisor Hyper-V e a segurança baseada em virtualização ativos.",
+    "fundamento": "O evento TPM-WMI 1808 identifica a placa-mãe MSI e a arquitetura AMD64. Kernel-Boot 153 registra a segurança baseada em virtualização e Hyper-V-Hypervisor 1 registra a inicialização do hipervisor. O executor chama o GameMaker e o Runner locais com os argumentos /runtime=VM e Windows Run.",
+    "modo_VM": "Máquina virtual do GameMaker. Não consta um Windows convidado com processadores virtuais e memória reservada para o jogo.",
+    "comparador_dezembro": {
+      "metodo": "AutoSync Song",
+      "compilador": "GCC 13.3.0",
+      "ambiente": "Ubuntu 24.04 no WSL",
+      "fonte": "Registro do compilador usado em 04/12/2026.",
+      "versao_wsl_no_inventario_de_14_12": 2,
+      "fonte_inventario": "Registro Lxss, distribuição Ubuntu-24.04, campo Version.",
+      "recursos_atribuidos_na_execucao": null
+    }
+  },
+  "graficos_pulso": {
+    "modo": "janela",
+    "cena_px": [
+      640,
+      360
+    ],
+    "area_exibicao_px": [
+      1280,
+      720
+    ],
+    "sincronizacao_vertical_no_projeto": false,
+    "metas_fps_matriz": [
+      30,
+      60,
+      120
+    ],
+    "hashes_sha256": {
+      "rooms/rm_music/rm_music.yy": "115369d79e84d2f548d07813c8f40fc2fc3efa967aa76fc614b5c7c88a0510c0",
+      "options/windows/options_windows.yy": "bca7fdb316f35c6137edb2fd27132f42209632771c6f5a7b211c63e2a8ba18ec"
+    },
+    "fontes": [
+      "Arquivos do projeto GameMaker identificados pelos respectivos resumos SHA-256.",
+      "manifest.json, campo sources, seis rodadas de julho",
+      "Arquivo local das fontes da comparação de dezembro (native_sources.zip)"
+    ],
+    "limite": "Dimensões e sincronização configuradas no projeto. A frequência física da tela e a taxa efetiva de quadros são medidas distintas."
+  },
+  "carga_concorrente": {
+    "execucao": [
+      "Windows PowerShell",
+      "Igor",
+      "Runner"
+    ],
+    "inventario_continuo_de_processos": false,
+    "fontes": [
+      "Etapa launch de sequence-result.json e manifesto de cada rodada.",
+      "Log System, Volsnap 24 e 35, registros 92930 e 92931 durante R5.",
+      "Log System, Hyper-V-VmSwitch 69, 67 e 232, registros 119682, 119685 e 119688 referentes ao WSL durante o suplemento."
+    ],
+    "limite": "Os eventos pontuais não quantificam a carga nem permitem atribuir uma causa às pausas."
+  },
+  "gamemaker": {
+    "ide": "2026.0.0.16",
+    "configuracao": "Default",
+    "alvo": "Windows",
+    "fonte_julho": "Manifestos locais das seis rodadas e relatórios de execução de cada cenário (sequence-result.json).",
+    "rodadas_julho": [
+      {
+        "id": "20260731T110644508Z-662d3e59",
+        "inicio_utc": "2026-07-31T11:06:44.5082718+00:00",
+        "fim_utc": "2026-07-31T11:29:59.6765523+00:00",
+        "inicializacoes_conferidas": 23,
+        "modo": "VM",
+        "runtime": "2024.14.4.268",
+        "powershell": "5.1.26100.8875",
+        "diferenca_criacao_pasta_inicio_ms": 8.73,
+        "arquivos_locais_coincidentes_por_sha256": 4
+      },
+      {
+        "id": "20260731T124919957Z-7516cd68",
+        "inicio_utc": "2026-07-31T12:49:19.9579217+00:00",
+        "fim_utc": "2026-07-31T13:11:55.3953188+00:00",
+        "inicializacoes_conferidas": 23,
+        "modo": "VM",
+        "runtime": "2024.14.4.268",
+        "powershell": "5.1.26100.8875",
+        "diferenca_criacao_pasta_inicio_ms": 9.08,
+        "arquivos_locais_coincidentes_por_sha256": 4
+      },
+      {
+        "id": "20260731T131345000Z-a2c24e25",
+        "inicio_utc": "2026-07-31T13:13:45.0000493+00:00",
+        "fim_utc": "2026-07-31T13:36:41.9081309+00:00",
+        "inicializacoes_conferidas": 23,
+        "modo": "VM",
+        "runtime": "2024.14.4.268",
+        "powershell": "5.1.26100.8875",
+        "diferenca_criacao_pasta_inicio_ms": 9.02,
+        "arquivos_locais_coincidentes_por_sha256": 4
+      },
+      {
+        "id": "20260731T141743064Z-fe50d85f",
+        "inicio_utc": "2026-07-31T14:17:43.0645118+00:00",
+        "fim_utc": "2026-07-31T14:40:53.7062893+00:00",
+        "inicializacoes_conferidas": 23,
+        "modo": "VM",
+        "runtime": "2024.14.4.268",
+        "powershell": "5.1.26100.8875",
+        "diferenca_criacao_pasta_inicio_ms": 11.68,
+        "arquivos_locais_coincidentes_por_sha256": 4
+      },
+      {
+        "id": "20260731T144251464Z-e08e272f",
+        "inicio_utc": "2026-07-31T14:42:51.4642805+00:00",
+        "fim_utc": "2026-07-31T15:05:47.9428805+00:00",
+        "inicializacoes_conferidas": 23,
+        "modo": "VM",
+        "runtime": "2024.14.4.268",
+        "powershell": "5.1.26100.8875",
+        "diferenca_criacao_pasta_inicio_ms": 10.12,
+        "arquivos_locais_coincidentes_por_sha256": 4
+      },
+      {
+        "id": "20260731T150743246Z-639a3738",
+        "inicio_utc": "2026-07-31T15:07:43.2466455+00:00",
+        "fim_utc": "2026-07-31T15:30:45.9059980+00:00",
+        "inicializacoes_conferidas": 23,
+        "modo": "VM",
+        "runtime": "2024.14.4.268",
+        "powershell": "5.1.26100.8875",
+        "diferenca_criacao_pasta_inicio_ms": 8.03,
+        "arquivos_locais_coincidentes_por_sha256": 4
+      }
+    ],
+    "fonte_dezembro": "Manifesto local da rodada de dezembro e relatórios de execução de cada cenário.",
+    "suplemento_dezembro": {
+      "id": "20261204T211857364Z-806b8c21",
+      "inicio_utc": "2026-12-04T21:18:57.3645887+00:00",
+      "fim_utc": "2026-12-04T21:28:54.0875639+00:00",
+      "inicializacoes_conferidas": 10,
+      "modo": "VM",
+      "runtime": "2026.0.0.23",
+      "powershell": "5.1.26100.9711"
+    }
+  }
+}

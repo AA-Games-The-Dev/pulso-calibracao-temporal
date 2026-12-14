@@ -1,0 +1,17 @@
+{
+  "verified": true,
+  "inventory_rows": 148,
+  "eligible_run_cases": 134,
+  "paired_continuations": 158,
+  "paired_seed_rows": 5056,
+  "numeric_checks_per_seed": 12,
+  "native_archives": {
+    "historico": "bf1e466c7c748be34a1f43e94507c130debf687b8d3759d5ae789f83112b4841",
+    "novo": "d23ea7acdaed17b159f86d4c3101c55e8caedae2fcc2f3e6bcb70a32f5b6192f"
+  },
+  "sha256": {
+    "inventario.csv": "a516d530496df1a3f7f85b2719ef4f33695108dc5ca4b715ee5dcda81509aa4d",
+    "pares.csv": "eee5bb8c970b5e3fbe8945daab71a2f723d6def528addd228742ea8b1797ed8c",
+    "sementes.csv.gz": "b817ba4f6239ab3887b0a6ee89f2261e6e6cf8d645824e82673aa7abb4906c7d"
+  }
+}

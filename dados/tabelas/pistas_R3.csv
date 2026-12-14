@@ -1,0 +1,17 @@
+﻿caso,pista,n,mediana_ms,B_global_ms
+jitter_moderate_positive_140,1,5,0.0,0.0
+jitter_moderate_positive_140,2,4,0.0,0.0
+jitter_moderate_positive_140,3,4,5.0,0.0
+jitter_moderate_positive_140,4,3,-10.0,0.0
+holdout_shift_sixty_ms_rejected,1,5,-60.0,60.0
+holdout_shift_sixty_ms_rejected,2,4,-60.0,60.0
+holdout_shift_sixty_ms_rejected,3,4,-60.0,60.0
+holdout_shift_sixty_ms_rejected,4,3,-60.0,60.0
+holdout_lane_cancellation_rejected,1,5,-40.0,0.0
+holdout_lane_cancellation_rejected,2,4,40.0,0.0
+holdout_lane_cancellation_rejected,3,4,40.0,0.0
+holdout_lane_cancellation_rejected,4,3,-40.0,0.0
+holdout_lane_concentrated_outliers_rejected,1,5,8.0,0.0
+holdout_lane_concentrated_outliers_rejected,2,4,-4.0,0.0
+holdout_lane_concentrated_outliers_rejected,3,4,-70.0,0.0
+holdout_lane_concentrated_outliers_rejected,4,3,0.0,0.0

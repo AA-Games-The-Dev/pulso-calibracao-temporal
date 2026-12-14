@@ -1,0 +1,13 @@
+﻿case_id,raw_acquisition_inputs_used,raw_median_candidate_ms,auto_frozen_ms,auto_fine_n,auto_did_persist,auto_holdout_reason,fine_mean_candidate_ms,fine_median_candidate_ms,accepted_estimation_samples,expected_outcome
+baseline-zero-frozen-r2,32,-0.0,0.0,0,False,fronteira_holdout_invalida,,,0,reject_preflight
+variant-zero-frozen-r2,32,-0.0,0.0,32,True,ok,-0.0,-0.0,38,persist
+variant-positive140-frozen-r2,32,140.0,140.0,32,True,ok,140.0,140.0,50,persist
+variant-negative140-frozen-r2,32,-140.0,-140.0,32,True,ok,-140.0,-140.0,50,persist
+variant-positive280-frozen-r2,32,280.0,280.0,32,True,ok,280.0,280.0,50,persist
+variant-negative280-frozen-r2,32,-280.0,-280.0,32,True,ok,-280.0,-280.0,50,persist
+variant-jitter-frozen-r2,32,140.0,140.0,32,True,ok,140.0,140.0,50,persist
+variant-last-acq-miss-frozen-r2,32,-0.0,0.0,32,True,ok,-0.0,-0.0,38,persist
+variant-incomplete-frozen-r2,0,,0.0,0,False,candidato_fino_incompleto,,,0,reject_holdout
+variant-drift80-frozen-r2,32,-0.0,0.0,32,False,mediana_residual_acima_do_limite,-0.0,-0.0,38,reject_holdout
+variant-hitch240-frozen-r2,32,-0.0,0.0,32,False,step_individual_acima_da_janela_de_julgamento,-0.0,-0.0,38,reject_holdout
+variant-verify-failure-frozen-r2,32,140.0,140.0,32,False,ok,140.0,140.0,50,reject_persistence
