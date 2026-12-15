@@ -25,7 +25,7 @@ def conferir_arquivos():
 
 def executar(programa, *argumentos):
     subprocess.run([sys.executable, "-B", "-X", "utf8", RAIZ / programa, *argumentos],
-                   cwd=RAIZ, check=True)
+                   cwd=RAIZ, check=True, env={**os.environ, "PYTHONIOENCODING": "utf-8"})
 
 
 def linhas(caminho):
@@ -66,4 +66,7 @@ def main():
 
 
 if __name__ == "__main__":
+    # Os subprocessos e o resumo final escrevem no mesmo arquivo quando há redirecionamento.
+    if not sys.stdout.isatty():
+        sys.stdout.reconfigure(encoding="utf-8")
     main()

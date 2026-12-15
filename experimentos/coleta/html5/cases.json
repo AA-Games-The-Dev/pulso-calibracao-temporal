@@ -1,0 +1,187 @@
+[
+  {
+    "bias_ms": 300,
+    "expected_correction_ms": 300,
+    "fps_pattern": [
+      60
+    ],
+    "initial_offset_auto_ms": 0,
+    "initial_offset_music_ms": 0,
+    "expected_outcome": "persist",
+    "chart_file": "charts/probe_easy.json",
+    "expected_notes": 99,
+    "expected_acquisition_end": 80,
+    "expected_holdout_start": 83,
+    "expected_holdout_notes": 16,
+    "expected_errors_exact": [],
+    "expected_error": "ok",
+    "expected_revalidation": "cold",
+    "case_id": "web-positive300",
+    "label": "Viés +300 ms",
+    "source_chart_sha256": "0a1befcaf7d54bbd63acc5de15caccb64e530116581bfbc60b8642a7b367ef86"
+  },
+  {
+    "bias_ms": -300,
+    "expected_correction_ms": -300,
+    "fps_pattern": [
+      60
+    ],
+    "initial_offset_auto_ms": 0,
+    "initial_offset_music_ms": 0,
+    "expected_outcome": "persist",
+    "chart_file": "charts/probe_easy.json",
+    "expected_notes": 99,
+    "expected_acquisition_end": 80,
+    "expected_holdout_start": 83,
+    "expected_holdout_notes": 16,
+    "expected_errors_exact": [],
+    "expected_error": "ok",
+    "expected_revalidation": "cold",
+    "case_id": "web-negative300",
+    "label": "Viés −300 ms",
+    "source_chart_sha256": "0a1befcaf7d54bbd63acc5de15caccb64e530116581bfbc60b8642a7b367ef86"
+  },
+  {
+    "bias_ms": 0,
+    "expected_correction_ms": 0,
+    "fps_pattern": [
+      30,
+      60,
+      120
+    ],
+    "initial_offset_auto_ms": 0,
+    "initial_offset_music_ms": 0,
+    "expected_outcome": "persist",
+    "chart_file": "charts/probe_easy.json",
+    "expected_notes": 99,
+    "expected_acquisition_end": 80,
+    "expected_holdout_start": 83,
+    "expected_holdout_notes": 16,
+    "expected_errors_exact": [],
+    "expected_error": "ok",
+    "expected_revalidation": "cold",
+    "fps_change_every_notes": 8,
+    "case_id": "web-variable-zero",
+    "label": "FPS-alvo 30/60/120, viés zero",
+    "source_chart_sha256": "0a1befcaf7d54bbd63acc5de15caccb64e530116581bfbc60b8642a7b367ef86"
+  },
+  {
+    "bias_ms": 140,
+    "expected_correction_ms": 140,
+    "fps_pattern": [
+      60
+    ],
+    "initial_offset_auto_ms": 140,
+    "initial_offset_music_ms": 140,
+    "expected_outcome": "reject_holdout",
+    "chart_file": "charts/probe_easy.json",
+    "expected_notes": 99,
+    "expected_acquisition_end": 80,
+    "expected_holdout_start": 83,
+    "expected_holdout_notes": 16,
+    "expected_errors_exact": [
+      "candidato_fino_incompleto",
+      "revalidacao_offset_carregado_incompleta"
+    ],
+    "expected_error": "candidato_fino_incompleto",
+    "expected_revalidation": "incomplete",
+    "acquisition_miss_every_n": 1,
+    "acquisition_miss_phase": 3,
+    "expected_final_pair": {
+      "offset_auto": 140,
+      "music": 140
+    },
+    "case_id": "web-loaded-incomplete140",
+    "label": "Revalidação incompleta",
+    "source_chart_sha256": "0a1befcaf7d54bbd63acc5de15caccb64e530116581bfbc60b8642a7b367ef86"
+  },
+  {
+    "bias_ms": 300,
+    "expected_correction_ms": 300,
+    "fps_pattern": [
+      60
+    ],
+    "initial_offset_auto_ms": -300,
+    "initial_offset_music_ms": -300,
+    "expected_outcome": "persist",
+    "chart_file": "charts/probe_easy.json",
+    "expected_notes": 99,
+    "expected_acquisition_end": 79,
+    "expected_holdout_start": 83,
+    "expected_holdout_notes": 16,
+    "expected_errors_exact": [],
+    "expected_error": "ok",
+    "expected_revalidation": "quarantine",
+    "case_id": "web-loaded-stale-extreme",
+    "label": "Quarentena e nova aquisição",
+    "source_chart_sha256": "0a1befcaf7d54bbd63acc5de15caccb64e530116581bfbc60b8642a7b367ef86"
+  },
+  {
+    "bias_ms": 140,
+    "expected_correction_ms": 140,
+    "fps_pattern": [
+      60
+    ],
+    "initial_offset_auto_ms": 30,
+    "initial_offset_music_ms": 0,
+    "expected_outcome": "reject_persistence",
+    "chart_file": "charts/probe_easy.json",
+    "expected_notes": 99,
+    "expected_acquisition_end": 80,
+    "expected_holdout_start": 83,
+    "expected_holdout_notes": 16,
+    "expected_errors_exact": [],
+    "expected_error": "ok",
+    "expected_revalidation": "cold",
+    "force_persistence_verification_failure": true,
+    "expected_final_pair": {
+      "offset_auto": 30,
+      "music": 0
+    },
+    "case_id": "web-rollback-asymmetric140",
+    "label": "Rollback do par 30/0",
+    "source_chart_sha256": "0a1befcaf7d54bbd63acc5de15caccb64e530116581bfbc60b8642a7b367ef86"
+  },
+  {
+    "bias_ms": 140,
+    "expected_correction_ms": 140,
+    "fps_pattern": [
+      60
+    ],
+    "initial_offset_auto_ms": 0,
+    "initial_offset_music_ms": 0,
+    "expected_outcome": "persist",
+    "chart_file": "charts/probe_chords.json",
+    "expected_notes": 102,
+    "expected_acquisition_end": 81,
+    "expected_holdout_start": 85,
+    "expected_holdout_notes": 17,
+    "expected_errors_exact": [],
+    "expected_error": "ok",
+    "expected_revalidation": "cold",
+    "case_id": "web-chord-positive140",
+    "label": "Acordes, viés +140 ms",
+    "source_chart_sha256": "1519b4da905416a413ef08f71878c62e839e16f70328a5413a0b5b32ff22bacb"
+  },
+  {
+    "bias_ms": 300,
+    "expected_correction_ms": 300,
+    "fps_pattern": [
+      30
+    ],
+    "initial_offset_auto_ms": 0,
+    "initial_offset_music_ms": 0,
+    "expected_outcome": "persist",
+    "chart_file": "charts/probe_easy.json",
+    "expected_notes": 99,
+    "expected_acquisition_end": 80,
+    "expected_holdout_start": 83,
+    "expected_holdout_notes": 16,
+    "expected_errors_exact": [],
+    "expected_error": "ok",
+    "expected_revalidation": "cold",
+    "case_id": "web-positive300-30fps",
+    "label": "Viés +300 ms, FPS-alvo 30",
+    "source_chart_sha256": "0a1befcaf7d54bbd63acc5de15caccb64e530116581bfbc60b8642a7b367ef86"
+  }
+]

@@ -1,10 +1,6 @@
 # Execução dos ensaios
 
-Os comandos abaixo partem da raiz do repositório. O primeiro gera as tabelas e os gráficos em uma pasta nova. Os demais usam essa pasta para gravar os resultados de cada comparação.
-
-```sh
-python reproduzir.py
-```
+Os comandos partem da raiz do repositório e usam a pasta `saida` criada por `python reproduzir.py` na [geração dos gráficos](../README.md). Basta executar esse comando uma vez.
 
 ## Média, mediana e reutilização
 
@@ -42,8 +38,6 @@ python experimentos/autosync/web_releitura.py dados/autosync/web_runs saida/nave
 
 Os comandos usam os [seis registros da versão 13](../dados/autosync/web_runs). O [procedimento do navegador](autosync/web_protocolo.md) descreve como as partidas foram pareadas. O script `web_ensaio.cjs` registra a automação utilizada. Uma nova sessão requer o pacote completo da versão 13, Chrome e Playwright. A distribuição inclui o mapa e a identificação da compilação, suficientes para reler os dados.
 
-Os [ensaios complementares em HTML5](../dados/html5/ensaios.zip) pertencem a outras etapas do desenvolvimento. A pasta `transicao` reúne a variante de aquisição sem pausa, `teclado_v9` conserva as duas partidas com entrada pelo navegador e `swing_wave` registra os percursos do roteiro, inclusive as interrupções.
-
 ## Execução de um cenário no GameMaker
 
 ```sh
@@ -65,3 +59,50 @@ O programa copia o pedido, o resultado e o registro da partida, quando ela chego
 O identificador do áudio no código histórico é fixo. Uma execução com o metrônomo precisa ser distinguida das partidas de julho, ainda que o registro apresente o mesmo identificador. Os comandos de análise usam os dados arquivados.
 
 O [executor original da matriz](../gamemaker/tools/run_auto_calibration_stress_matrix.ps1) depende de quatro programas auxiliares externos. Duas versões de julho não foram recuperadas. Por isso, o programa em Python executa um caso por vez a partir do jogo compilado. Ele confere a identidade e os julgamentos da partida, sem refazer a auditoria do compilador da matriz original.
+
+## Coleta das partidas de 99 notas no Windows
+
+Na comparação com a mediana simples (Seção 4.6.1), o jogo recebeu o mesmo mapa nas 12 partidas. Na primeira, a aquisição ia até a nota 83. Nas outras 11, o jogo encerrou a aquisição na nota 80 e continuou a julgar as três notas de transição. A [função que separa os trechos](coleta/mediana/transition_probe.gml) usa os tempos das notas para fazer essa divisão.
+
+O comando abaixo confere, na ordem da coleta, os parâmetros dos 12 cenários com os [pedidos de novembro](../dados/mediana/logs.zip). Essa conferência usa PowerShell 7 e Python.
+
+```powershell
+pwsh -NoProfile -File experimentos/coleta/mediana/run_frozen_matrix.ps1 -Conferir
+```
+
+Para uma nova execução, [prepare.py](coleta/mediana/prepare.py) aplica as rotinas de coleta ao projeto da defesa. O programa confere o mapa de *Swing Wave* pelo SHA-256 e gera um metrônomo de 69,12 s. Os registros usados na Tabela 4.7 são os das partidas de novembro com a gravação original.
+
+```powershell
+python experimentos/coleta/mediana/prepare.py saida/projeto99
+```
+
+No GameMaker, abra `saida/projeto99/PulsoMediana.yyp` e gere o ZIP para Windows, VM, configuração Default. A série de novembro usou o runtime 2026.0.0.23. Extraia o pacote em `bin/mediana`. A execução requer um perfil de teste do Windows sem a pasta `%LOCALAPPDATA%\PulsoMediana` e sem outra instância do jogo aberta.
+
+```powershell
+pwsh -NoProfile -File experimentos/coleta/mediana/run_frozen_matrix.ps1 -Exe bin/mediana/PulsoMediana.exe -Saida saida/partidas99 -PerfilDeTeste
+```
+
+O [executor](coleta/mediana/run_frozen_matrix.ps1) abre [uma partida por vez](coleta/mediana/run_case.ps1). Cada partida começa sem o ajuste da anterior. O programa conserva a pasta de cada execução com o identificador da partida e [confere](coleta/mediana/audit_case.py) os julgamentos, os tempos, o ajuste e a decisão de gravá-lo.
+
+## Coleta no navegador
+
+Os [registros de HTML5](../dados/html5/ensaios.zip) reúnem três ensaios. O comando `python reproduzir.py` lê esses arquivos sem abrir o jogo.
+
+| Seção | Ensaio | Arquivos de coleta |
+| --- | --- | --- |
+| 4.4.4 | Transição entre aquisição e validação, com 11 execuções em oito cenários | [Rotina do GameMaker](coleta/html5/web_probe_harness.gml) e [cenários](coleta/html5/cases.json) |
+| 4.4.5 | Controle e Auto na versão 9, com 88 notas por partida | [Entrada pelo teclado](coleta/navegador/entrada.cjs), opção `teclado` |
+| 4.4.6 | Cinco métodos no mapa Fácil de *Swing Wave* | [Roteiro e interrupções](coleta/navegador/entrada.cjs), opções `06`, `07` e `08` |
+
+No primeiro ensaio, o próprio jogo programou os toques. A rotina em GML fazia parte da compilação HTML5 usada nessa série. Ao iniciar um caso, ela limpava os ajustes da sessão de teste e lia os parâmetros de `web_probe/cases.json`. Ao final, o arquivo exportado reunia o resultado, os eventos da partida e o conteúdo do arquivo de ajustes.
+
+Nos outros dois ensaios, o navegador enviou as teclas com atraso programado de 55 ms. A rodada 06 parou antes da avaliação do Fix. Na 07, o programa provocou uma pausa de 275 ms. A 08 completou as seis partidas e gerou os 594 julgamentos usados na comparação dos cinco métodos.
+
+Uma nova coleta pelo teclado requer Node.js, Playwright, Chrome e a cópia local da compilação correspondente. Os pacotes do jogo e as gravações ficam fora do repositório. Cada pasta em `bin` contém o `index.html` e o `research-build.json` da respectiva compilação. O programa confere a versão e o mapa antes de abrir o Chrome. No exemplo, a pasta `saida` já existe e cada execução cria uma subpasta nova.
+
+```powershell
+node experimentos/coleta/navegador/entrada.cjs teclado bin/v9 saida/teclado
+node experimentos/coleta/navegador/entrada.cjs 06 bin/inicio saida/rodada06
+node experimentos/coleta/navegador/entrada.cjs 07 bin/v10 saida/rodada07
+node experimentos/coleta/navegador/entrada.cjs 08 bin/v10 saida/rodada08
+```
